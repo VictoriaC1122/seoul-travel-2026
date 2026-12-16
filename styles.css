@@ -2419,8 +2419,10 @@ body[data-page]:not([data-page="overview"]) .destinations {
   }
 
   #page-budget .budget-summary-grid {
-    display: none;
+    display: grid;
   }
+
+  #budgetSummary > :not(:first-child) { display:none }
 
   .key-info-card,
   .content-panel,
@@ -3004,4 +3006,136 @@ body[data-page]:not([data-page="overview"]) .destinations {
   .itinerary-card {
     padding: 16px;
   }
+}
+
+/* Seoul field guide */
+body {
+  --text-dark: #283950;
+  --text-mid: #485970;
+  --text-light: #566780;
+  --primary-dark: #384f70;
+  --primary-mid: #586e90;
+  --shadow: 0 8px 30px #35445b09;
+  --shadow-soft: 0 4px 14px #35445b08;
+  background: #f7f6f3;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  font-variant-numeric: tabular-nums;
+  padding-top: env(safe-area-inset-top);
+}
+button { cursor: pointer }
+:focus-visible { outline: 3px solid var(--primary-dark); outline-offset: 2px }
+.site-toolbar { margin-bottom: 18px }
+.cover {
+  width: min(1180px, 100% - 48px);
+  margin: 0 auto 36px;
+  padding: 58px 16px 78px;
+  text-align: center;
+  border-radius: 24px;
+  background: #dbe5f0 url("./assets/seoul.svg") center bottom / 100% 100% no-repeat;
+}
+.cover p, .chapter small {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: .1em;
+  color: var(--primary-dark);
+}
+.cover p { letter-spacing: .29em }
+.cover h1 { font-size: clamp(34px, 4vw, 56px); line-height: 1.35; margin: 10px 0 }
+.cover button {
+  background: var(--primary-dark);
+  color: white;
+  border-radius: 40px;
+  padding: 11px 24px;
+  min-height: 48px;
+  margin-top: 22px;
+  font-weight: 600;
+}
+.cover button::after { content: "　→" }
+body[data-page]:not([data-page="overview"]) .cover {
+  padding: 0;
+  background: none;
+  margin: 24px auto;
+}
+body[data-page]:not([data-page="overview"]) .cover > :not(h1) { display: none }
+body[data-page]:not([data-page="overview"]) .cover h1 { font-size: 19px; color: var(--primary-dark) }
+.chapters h2 { font-size: 28px; margin-bottom: 16px }
+#dayPreviewList { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px }
+.chapter {
+  text-align: left;
+  display: grid;
+  align-content: start;
+  position: relative;
+  border-radius: 20px;
+  background: white;
+  color: var(--text-mid);
+  box-shadow: var(--shadow);
+  transition: box-shadow .2s;
+}
+.chapter img { aspect-ratio: 2; object-fit: cover; object-position: center 43%; border-radius: 20px 20px 0 0 }
+.chapter > span { padding: 20px 22px 24px; line-height: 1.65; font-size: 15px }
+.chapter small { display:block; letter-spacing: .035em }
+.chapter strong { display:block; margin: 6px 0 10px; font: 700 21px/1.5 "Noto Serif TC", serif; color: var(--text-dark) }
+.chapter b { position:absolute; top:14px; right:14px; background:#fffefaf5; width:34px; line-height:34px; border-radius:100%; text-align:center }
+.chapter:hover, .chapter:focus-visible { box-shadow: 0 0 0 2px var(--primary-mid) }
+.page-section.active { animation:none }
+.section-card { border-radius:22px; background:#fff; backdrop-filter:none }
+.section-card > .section-label { display:none }
+.section-card .lead { margin: 6px 0 22px; color:var(--text-mid) }
+.section-card .content-panel { box-shadow:none }
+.section-card .itinerary-meta-label, .price-label, .budget-summary-label { font-size:13px }
+.day-hint { font-size:15px; color:var(--primary-dark) }
+.itinerary-card { scroll-margin-top: 172px }
+.itinerary-card[open] .accordion-summary { grid-template-columns: 36% 1fr; gap:24px; align-items:center }
+.itinerary-card .accordion-topline { flex-direction:row; align-items:center; flex-wrap:wrap }
+.itinerary-card .itinerary-summary-copy h3 { margin: 6px 0 }
+.itinerary-card .itinerary-hotel-line { display:none }
+.itinerary-card .itinerary-curation-note,.itinerary-card .itinerary-stop-note,.itinerary-card .itinerary-rhythm { font-size:15px }
+.itinerary-card .itinerary-meta-value { font-size:16px; line-height:1.6; font-weight:500 }
+.itinerary-card .itinerary-stop-time { font-size:15px; letter-spacing:0 }
+.itinerary-section-heading .itinerary-meta-label { font-size:18px; font-weight:700; color:var(--text-dark) }
+.itinerary-card .itinerary-stop-body { padding:8px 0; border:none; background:none }
+.itinerary-card .itinerary-stop::before { top:14px }
+.budget-highlight-item { padding:16px; min-width:0 }
+.budget-highlight-item:nth-child(-n+2) { background:#edf2f8; border-radius:16px }
+.modal-close,.practical-summary,.check-toggle { min-height:44px }
+@media(max-width: 1050px) {
+  #dayPreviewList { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .day-jump-nav { top:144px }
+  .itinerary-card { scroll-margin-top:224px }
+}
+@media(max-width:767px) {
+  .control-dock,.cover { width:calc(100% - 32px) }
+  .site-toolbar { margin-bottom: 10px }
+  .pill-btn { font-size:13px; padding-inline:2px }
+  .cover { padding:24px 8px 102px; background-size:100% 58%; margin-bottom:22px }
+  .cover p { font-size:11px }
+  .cover h1 { margin:6px 0; font-size:32px }
+  .cover button { margin-top:14px; font-size:15px; padding:8px 18px }
+  body[data-page]:not([data-page="overview"]) .cover { margin:14px auto }
+  .chapters h2 { font-size:23px; margin-bottom:12px }
+  #dayPreviewList { grid-template-columns:1fr; gap:16px }
+  .chapter > span { padding:16px 18px 20px }
+  .chapter strong { font-size:19px }
+  .bottom-nav { bottom:max(8px, env(safe-area-inset-bottom)); padding:5px; gap:2px }
+  .bottom-nav-item { font-size:12px; padding-inline:0; letter-spacing:0 }
+  :lang(en) .bottom-nav-item { font-size:11px }
+  .mobile-page-pill { white-space:normal; overflow-wrap:anywhere; padding:4px }
+  .section-card .content-panel:not(.featured-panel), #page-itinerary .itinerary-card {
+    padding:0; border:0; background:none; box-shadow:none; border-radius:0;
+  }
+  .day-jump-nav { top:6px; display:grid; gap:2px; padding:4px }
+  .day-jump-button { font-size:12px; padding:5px 0; letter-spacing:0 }
+  .day-jump-button small { font-size:11px }
+  .itinerary-card { scroll-margin-top:76px }
+  .itinerary-card[open] .accordion-summary { grid-template-columns:1fr; gap:8px }
+  .itinerary-card[open] .itinerary-cover img { aspect-ratio:2.25 }
+  .itinerary-card .itinerary-overline { display:none }
+  .itinerary-card .itinerary-stop-body { margin-left:14px }
+  .itinerary-card .itinerary-stop { gap:14px }
+  .itinerary-card .itinerary-stop-time { font-size:14px }
+  .itinerary-card .itinerary-curation-card { padding:12px 0; border:0 }
+  .hotel-gallery .gallery-item,.hanbok-gallery .gallery-item { min-width:0 }
+  .gallery-item img { height:auto; object-fit:cover }
+  .budget-highlight-item { padding:14px }
+  .flight-card .flight-topline { flex-direction:row; align-items:center; flex-wrap:wrap }
 }

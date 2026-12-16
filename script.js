@@ -56,15 +56,15 @@ const t = {
     languageSwitcher: "語言",
     currencySwitcher: "幣別",
     heroKicker: "Seoul travel handbook",
-    heroTitle: "首爾旅行 2026",
-    heroSubtitle: "2026 年 5 月 · 首爾旅行手冊",
+    heroTitle: "首爾旅行手冊",
+    heroSubtitle: "5 月 15 日至 20 日　·　六天五夜",
     heroDates: "2026 / 05 / 15 - 2026 / 05 / 20",
     heroCity: "首爾",
     heroAreaStay: "弘大",
     heroAreaShoot: "北村 / 安國",
     heroAreaPalace: "景福宮",
     heroDestinations: "弘大 · 漢南洞 · 狎鷗亭 · 聖水 · 北村 · 安國",
-    heroNarrative: "從韓屋街巷與宮牆光影開始，沿著地鐵線穿過咖啡廳、選物店、夜晚餐桌與城市轉場，把首爾的日常節奏慢慢收進行李裡。",
+    heroNarrative: "從韓屋街巷與宮牆光影開始，沿著地鐵線穿過咖啡廳、選物店、晚餐與城市轉場，把首爾的日常節奏慢慢收進行李裡。",
     heroPrimaryAction: "查看行程",
     heroSecondaryAction: "韓服資訊",
     keyInfoTitle: "旅程摘要",
@@ -78,7 +78,7 @@ const t = {
     navItinerary: "行程",
     navNotes: "備註",
     overviewKicker: "總覽",
-    overviewTitle: "首爾旅程總覽",
+    overviewTitle: "六日街區散步",
     overviewLead: "先把日期、街區和每天的旅行節奏收在同一頁，翻開就能知道這趟旅程會往哪裡走。",
     overviewSnapshotTitle: "旅程亮點",
     overviewPreviewTitle: "每日預覽",
@@ -89,7 +89,7 @@ const t = {
     overviewFlightTitle: "航班與支援",
     overviewItineraryTitle: "每日行程",
     itineraryKicker: "行程",
-    itineraryLead: "把每天的區域、節奏與移動方式收在一起，翻到哪一天就能立刻進入旅程。",
+    itineraryLead: "5 月 15 日至 20 日　·　首爾當地時間",
     homeShortcutHanbok: "韓服",
     homeShortcutHanbokNote: "拍攝時間、方案與畫面整理在這裡",
     homeShortcutMap: "交通",
@@ -100,20 +100,20 @@ const t = {
     homeShortcutHotelNote: "住宿資訊、照片與連結整理在這頁",
     flightsKicker: "航班",
     flightsTitle: "航班",
-    flightsLead: "航班、票價跟會員權益都放這裡，要核對時比較快。",
+    flightsLead: "桃園與仁川當地時間，首爾比台北快一小時。",
     flightsSummaryTitle: "航班資訊",
     flightsFareTitle: "票價與艙等",
     flightsLinkTitle: "官方連結",
     airlineBenefitsTitle: "中信華航黑卡重點",
     hotelKicker: "住宿",
     hotelTitle: "住宿",
-    hotelLead: "住宿資料都放一起，要找地址或價格比較快。",
+    hotelLead: "弘大西橋洞　·　5 月 15 日入住，20 日退房",
     hotelGalleryTitle: "住宿照片",
     hotelExteriorCaption: "飯店外觀",
     hotelRoomCaption: "高級雙床房",
     hanbokKicker: "韓服",
     hanbokTitle: "韓服",
-    hanbokLead: "拍攝當天直接打開這頁，節奏和細節都會比較穩。",
+    hanbokLead: "5 月 19 日（二）14:00　·　옥한복，安國站附近",
     hanbokRulesTitle: "拍攝前讀一下",
     hanbokReferenceTitle: "參考照片",
     hanbokCaptionOne: "霧藍韓服參考",
@@ -123,7 +123,7 @@ const t = {
     instructionsCaption: "店家拍攝規則",
     routeKicker: "交通",
     routeTitle: "交通",
-    routeLead: "把出發時間、移動方式和沿途節奏整理在一起，出門前看這頁就好。",
+    routeLead: "5 月 19 日　·　弘大到北村，地鐵轉乘一次，約 35 至 45 分鐘。",
     routeStepsTitle: "今日路線",
     routeTimelineTitle: "出發節奏",
     routeOptionsTitle: "移動方式",
@@ -131,7 +131,7 @@ const t = {
     subwayCaption: "首爾地鐵官方路線圖",
     budgetKicker: "預算",
     budgetTitle: "預算",
-    budgetLead: "預算先這樣抓，切幣別時也會一起留韓元給你看。",
+    budgetLead: "兩人合計，含來回機票。韓服訂金已計入套餐。",
     budgetRateNote: "換算基準：1 TWD 約 41.8 KRW、1 CNY 約 186.5 KRW；實際轉帳與刷卡金額以付款當日匯率為準。",
     budgetSummaryTitle: "預算摘要",
     budgetBreakdownTitle: "費用明細",
@@ -143,7 +143,7 @@ const t = {
     perPersonCostLabel: "每人預估",
     paidSoFarLabel: "目前已付",
     remainingTripBudgetLabel: "後續還需準備",
-    totalTripCostNote: "含韓服、飯店、交通、餐食、購物",
+    totalTripCostNote: "含機票、住宿、韓服及日常開銷",
     perPersonCostNote: "以兩人平均分攤估算",
     paidSoFarNote: "目前已知訂金",
     remainingTripBudgetNote: "扣除訂金後的其餘預算",
@@ -153,7 +153,7 @@ const t = {
     flexibleBudgetNote: "交通、餐食與購物估算",
     notesKicker: "備註",
     notesTitle: "備註",
-    notesLead: "把旅途中會回頭確認的資料留在這裡，找起來比較安心。",
+    notesLead: "行前準備、地圖與預約連結",
     checklistTitle: "行前清單",
     linksTitle: "實用連結",
     bottomHome: "首頁",
@@ -166,7 +166,7 @@ const t = {
     bottomMore: "更多",
     todayRouteTitle: "今日路線",
     itineraryMoreTitle: "餐食、採買與提醒",
-    itineraryMoreNote: "需要時再展開查看",
+    itineraryMoreNote: "咖啡、散步路線、拍照與穿搭",
     mobileMoreLabel: "其他實用分頁",
     dateText: "日期",
     timeText: "時間",
@@ -183,8 +183,8 @@ const t = {
     addonText: "加購",
     totalText: "總計",
     depositText: "訂金",
-    surchargeText: "卡片可能加收 10%",
-    cashText: "韓元現金先備著",
+    surchargeText: "若改刷卡，可能加收 10%",
+    cashText: "尾款以微信轉帳，現金備用",
     startLabel: "起點",
     destinationLabel: "目的地",
     durationLabel: "時間",
@@ -204,8 +204,8 @@ const t = {
     languageSwitcher: "Language",
     currencySwitcher: "Currency",
     heroKicker: "Seoul travel handbook",
-    heroTitle: "Seoul Travel 2026",
-    heroSubtitle: "May 2026 · Seoul Travel Handbook",
+    heroTitle: "Seoul in May",
+    heroSubtitle: "15–20 May  ·  Six days, five nights",
     heroDates: "2026 / 05 / 15 - 2026 / 05 / 20",
     heroCity: "Seoul",
     heroAreaStay: "Hongdae",
@@ -226,7 +226,7 @@ const t = {
     navItinerary: "Itinerary",
     navNotes: "Notes",
     overviewKicker: "Overview",
-    overviewTitle: "Seoul Journey Overview",
+    overviewTitle: "Six days in Seoul",
     overviewLead: "See the dates, districts, and rhythm of the trip in one place before diving into each day.",
     overviewSnapshotTitle: "Trip highlights",
     overviewPreviewTitle: "Day-by-day preview",
@@ -237,7 +237,7 @@ const t = {
     overviewFlightTitle: "Flights and support",
     overviewItineraryTitle: "Daily itinerary",
     itineraryKicker: "Itinerary",
-    itineraryLead: "Each day shows the plan, area, transport, cost, and reminder.",
+    itineraryLead: "May 15–20 · Seoul time",
     homeShortcutHanbok: "Hanbok",
     homeShortcutHanbokNote: "Timing, package, and visual references",
     homeShortcutMap: "Transport",
@@ -248,20 +248,20 @@ const t = {
     homeShortcutHotelNote: "Stay details, photos, and booking link",
     flightsKicker: "Flights",
     flightsTitle: "Flights",
-    flightsLead: "Flights, fare details, and member perks are all here for quick checking.",
+    flightsLead: "Local times. Seoul is one hour ahead of Taipei.",
     flightsSummaryTitle: "Flight details",
     flightsFareTitle: "Fare and cabin notes",
     flightsLinkTitle: "Official links",
     airlineBenefitsTitle: "CTBC China Airlines black card highlights",
     hotelKicker: "Hotel",
     hotelTitle: "Hotel",
-    hotelLead: "The address, room type, and price are all here on one page.",
+    hotelLead: "Seogyo, Hongdae · Check-in May 15, check-out May 20",
     hotelGalleryTitle: "Hotel photos",
     hotelExteriorCaption: "Hotel exterior",
     hotelRoomCaption: "Deluxe twin room",
     hanbokKicker: "Hanbok",
     hanbokTitle: "Hanbok",
-    hanbokLead: "Open this page first on the shoot day.",
+    hanbokLead: "Tue, May 19 · 14:00 · Ok Hanbok near Anguk Station",
     hanbokRulesTitle: "Shooting notes",
     hanbokReferenceTitle: "Reference photos",
     hanbokCaptionOne: "Blue hanbok reference",
@@ -271,7 +271,7 @@ const t = {
     instructionsCaption: "Store shooting instructions",
     routeKicker: "Transportation",
     routeTitle: "Transportation",
-    routeLead: "How to go, what to take, and when to leave are all here.",
+    routeLead: "May 19 · Hongdae to Bukchon · One transfer, 35–45 min",
     routeStepsTitle: "Route steps",
     routeTimelineTitle: "Suggested timing",
     routeOptionsTitle: "Route cards",
@@ -279,7 +279,7 @@ const t = {
     subwayCaption: "Official Seoul Metro map",
     budgetKicker: "Budget",
     budgetTitle: "Budget",
-    budgetLead: "Use this as the rough budget page. KRW stays visible for payment.",
+    budgetLead: "For two, including return flights. The deposit is part of the hanbok fee.",
     budgetRateNote: "Conversion basis: 1 TWD is about 41.8 KRW and 1 CNY is about 186.5 KRW. Actual transfer and card amounts follow the payment-day rate.",
     budgetSummaryTitle: "Budget summary",
     budgetBreakdownTitle: "Simple breakdown",
@@ -291,7 +291,7 @@ const t = {
     perPersonCostLabel: "Estimated per person",
     paidSoFarLabel: "Paid so far",
     remainingTripBudgetLabel: "Still to prepare",
-    totalTripCostNote: "Includes hanbok, hotel, transport, food, and shopping",
+    totalTripCostNote: "Flights, hotel, hanbok and daily expenses",
     perPersonCostNote: "Split evenly for two people",
     paidSoFarNote: "Known deposit already paid",
     remainingTripBudgetNote: "Remaining trip budget after deposit",
@@ -301,20 +301,20 @@ const t = {
     flexibleBudgetNote: "Transport, food, and shopping estimates",
     notesKicker: "Notes",
     notesTitle: "Notes",
-    notesLead: "Day plans, checklists, and links are all here.",
+    notesLead: "Packing, maps and bookings",
     checklistTitle: "Checklist",
     linksTitle: "Useful links",
     bottomHome: "Home",
     bottomSchedule: "Schedule",
     bottomChecklist: "Checklist",
     bottomHanbok: "Hanbok",
-    bottomMap: "Map",
+    bottomMap: "Transit",
     bottomBudget: "Budget",
     bottomItinerary: "Itinerary",
     bottomMore: "More",
     todayRouteTitle: "Today’s route",
     itineraryMoreTitle: "Food, shopping & notes",
-    itineraryMoreNote: "Open when you need the details",
+    itineraryMoreNote: "Cafés, walks, photo spots and clothing",
     mobileMoreLabel: "More useful pages",
     dateText: "Date",
     timeText: "Time",
@@ -331,8 +331,8 @@ const t = {
     addonText: "Add-on",
     totalText: "Total",
     depositText: "Deposit",
-    surchargeText: "Card may +10%",
-    cashText: "Bring KRW cash if you can",
+    surchargeText: "Card payments may incur a 10% fee",
+    cashText: "WeChat transfer · Cash as backup",
     startLabel: "Start",
     destinationLabel: "Destination",
     durationLabel: "Duration",
@@ -352,8 +352,8 @@ const t = {
     languageSwitcher: "언어",
     currencySwitcher: "통화",
     heroKicker: "Seoul travel handbook",
-    heroTitle: "서울 여행 2026",
-    heroSubtitle: "2026년 5월 · 서울 여행 핸드북",
+    heroTitle: "5월의 서울",
+    heroSubtitle: "5월 15일~20일  ·  5박 6일",
     heroDates: "2026 / 05 / 15 - 2026 / 05 / 20",
     heroCity: "서울",
     heroAreaStay: "홍대",
@@ -374,7 +374,7 @@ const t = {
     navItinerary: "일정",
     navNotes: "메모",
     overviewKicker: "개요",
-    overviewTitle: "서울 여행 개요",
+    overviewTitle: "서울 산책 6일",
     overviewLead: "날짜, 동네, 하루 리듬을 한 페이지에 모아두어 전체 흐름을 먼저 잡을 수 있습니다.",
     overviewSnapshotTitle: "여행 하이라이트",
     overviewPreviewTitle: "하루 미리보기",
@@ -385,7 +385,7 @@ const t = {
     overviewFlightTitle: "항공편 및 지원",
     overviewItineraryTitle: "일별 일정",
     itineraryKicker: "일정",
-    itineraryLead: "하루별로 주요 일정, 구역, 이동, 비용, 메모를 같이 봅니다.",
+    itineraryLead: "5월 15~20일 · 서울 현지 시간",
     homeShortcutHanbok: "한복",
     homeShortcutHanbokNote: "촬영 시간, 플랜, 레퍼런스 정리",
     homeShortcutMap: "교통",
@@ -396,20 +396,20 @@ const t = {
     homeShortcutHotelNote: "숙소 정보, 사진, 예약 링크 정리",
     flightsKicker: "항공편",
     flightsTitle: "항공편",
-    flightsLead: "항공편, 운임, 회원 혜택을 한 페이지에 모아뒀습니다.",
+    flightsLead: "현지 시간 기준이며 서울은 타이베이보다 한 시간 빠릅니다.",
     flightsSummaryTitle: "항공편 정보",
     flightsFareTitle: "운임 및 좌석 메모",
     flightsLinkTitle: "공식 링크",
     airlineBenefitsTitle: "중신 화항 블랙카드 핵심",
     hotelKicker: "호텔",
     hotelTitle: "호텔",
-    hotelLead: "주소, 객실, 가격을 한 페이지에 모아뒀습니다.",
+    hotelLead: "홍대 서교동 · 5월 15일 체크인, 20일 체크아웃",
     hotelGalleryTitle: "호텔 사진",
     hotelExteriorCaption: "호텔 외관",
     hotelRoomCaption: "디럭스 트윈룸",
     hanbokKicker: "한복",
     hanbokTitle: "한복",
-    hanbokLead: "촬영 당일엔 이 페이지부터 보면 됩니다.",
+    hanbokLead: "5월 19일 화요일 14:00 · 안국역 옥한복",
     hanbokRulesTitle: "촬영 안내",
     hanbokReferenceTitle: "레퍼런스 사진",
     hanbokCaptionOne: "블루 한복 레퍼런스",
@@ -419,7 +419,7 @@ const t = {
     instructionsCaption: "매장 촬영 안내",
     routeKicker: "교통",
     routeTitle: "교통",
-    routeLead: "어떻게 가는지, 뭘 타는지, 몇 시에 나가면 되는지 여기서 보면 됩니다.",
+    routeLead: "5월 19일 · 홍대에서 북촌까지 환승 1회, 약 35~45분",
     routeStepsTitle: "이동 순서",
     routeTimelineTitle: "추천 시간표",
     routeOptionsTitle: "이동 옵션",
@@ -427,7 +427,7 @@ const t = {
     subwayCaption: "서울 메트로 공식 노선도",
     budgetKicker: "예산",
     budgetTitle: "예산",
-    budgetLead: "예산은 일단 이 정도로 보면 됩니다. KRW도 같이 남겨둡니다.",
+    budgetLead: "왕복 항공권 포함 2인 기준입니다. 한복 예약금은 총액에 포함됩니다.",
     budgetRateNote: "환산 기준: 1 TWD는 약 41.8 KRW, 1 CNY는 약 186.5 KRW입니다. 실제 송금 및 카드 금액은 결제일 환율을 따릅니다.",
     budgetSummaryTitle: "예산 요약",
     budgetBreakdownTitle: "비용 상세",
@@ -439,7 +439,7 @@ const t = {
     perPersonCostLabel: "1인 예상 비용",
     paidSoFarLabel: "현재까지 결제",
     remainingTripBudgetLabel: "추가로 준비할 금액",
-    totalTripCostNote: "한복, 호텔, 교통, 식비, 쇼핑 포함",
+    totalTripCostNote: "항공권, 숙박, 한복 및 생활비 포함",
     perPersonCostNote: "2인 균등 분담 기준",
     paidSoFarNote: "현재 확인된 예약금",
     remainingTripBudgetNote: "예약금을 제외한 나머지 예산",
@@ -449,7 +449,7 @@ const t = {
     flexibleBudgetNote: "교통, 식비, 쇼핑 예상액",
     notesKicker: "메모",
     notesTitle: "메모",
-    notesLead: "자잘하지만 필요한 것들은 여기에 모아뒀습니다.",
+    notesLead: "여행 준비물과 지도, 예약 링크",
     checklistTitle: "체크리스트",
     linksTitle: "유용한 링크",
     bottomHome: "홈",
@@ -462,7 +462,7 @@ const t = {
     bottomMore: "더보기",
     todayRouteTitle: "오늘의 동선",
     itineraryMoreTitle: "식사·쇼핑·메모",
-    itineraryMoreNote: "필요할 때 펼쳐보세요",
+    itineraryMoreNote: "카페, 산책길, 촬영 장소와 옷차림",
     mobileMoreLabel: "기타 실용 페이지",
     dateText: "날짜",
     timeText: "시간",
@@ -480,7 +480,7 @@ const t = {
     totalText: "총액",
     depositText: "예약금",
     surchargeText: "카드 결제 시 10% 추가 가능",
-    cashText: "가능하면 KRW 현금도 챙기기",
+    cashText: "잔금은 위챗 송금, 예비 현금 준비",
     startLabel: "출발",
     destinationLabel: "도착",
     durationLabel: "시간",
@@ -592,8 +592,8 @@ const data = {
       { title: { "zh-Hant": "每人每晚", en: "Per person / night", ko: "1인 1박 기준" }, krw: (COSTS.hotelTwdTotal / (5 * COSTS.travelers)) * rates.TWD.krwPerUnit },
     ],
     copy: [
-      { title: { "zh-Hant": "住弘大最省事", en: "Hongdae is the easiest base", ko: "홍대가 가장 편한 베이스" }, desc: { "zh-Hant": "吃飯、晚上回去和最後幾天購物都很順。", en: "Food, late returns, and shopping days all become easier from Hongdae.", ko: "식사, 늦은 귀가, 쇼핑 일정이 모두 더 편해집니다." } },
-      { title: { "zh-Hant": "拍攝日出發點很清楚", en: "Clear starting point for shoot day", ko: "촬영일 출발지가 명확함" }, desc: { "zh-Hant": "從這裡去安國站動線簡單。", en: "The route to Anguk is simple from here.", ko: "안국역 이동 동선이 단순합니다." } },
+      { title: { "zh-Hant": "西橋洞周邊", en: "Hongdae is the easiest base", ko: "홍대가 가장 편한 베이스" }, desc: { "zh-Hant": "吃飯、晚上回去和最後幾天購物都很順。", en: "Food, late returns, and shopping days all become easier from Hongdae.", ko: "식사, 늦은 귀가, 쇼핑 일정이 모두 더 편해집니다." } },
+      { title: { "zh-Hant": "前往安國", en: "Clear starting point for shoot day", ko: "촬영일 출발지가 명확함" }, desc: { "zh-Hant": "弘大入口站搭 2 號線，乙支路三街轉 3 號線。", en: "The route to Anguk is simple from here.", ko: "안국역 이동 동선이 단순합니다." } },
     ],
     href: "https://www.agoda.com/zh-tw/localstitch-seogyo-town/hotel/seoul-kr.html?checkIn=2026-05-15&los=5&adults=2&rooms=1&travellerType=1&ds=qgMT%2Bi%2FlTw7Mxwmp",
   },
@@ -606,21 +606,21 @@ const data = {
       { "zh-Hant": "12 張精修", en: "12 retouched photos", ko: "보정 12장" },
     ],
     rules: [
-      { title: { "zh-Hant": "準時到，畫面才從容", en: "Punctuality matters most", ko: "정시 도착이 가장 중요" }, desc: { "zh-Hant": "若晚到超過 20 分鐘，店家會另外計費，拍攝時間也可能跟著縮短。", en: "A 20-minute delay triggers a penalty and may shorten the shoot.", ko: "20분 지각 시 벌금과 시간 단축이 있습니다." } },
-      { title: { "zh-Hant": "12:45 - 13:00 出門最從容", en: "Leaving around 12:45 - 13:00 works well", ko: "12:45 - 13:00 출발이면 무난" }, desc: { "zh-Hant": "北村巷子容易繞，早一點到附近，拍攝前心情也會比較穩。", en: "Bukchon is easy to get turned around in, so getting there a bit early helps.", ko: "북촌은 길이 헷갈리기 쉬워서 조금 일찍 도착하는 편이 편합니다." } },
+      { title: { "zh-Hant": "預約規則", en: "Punctuality matters most", ko: "정시 도착이 가장 중요" }, desc: { "zh-Hant": "遲到 20 分鐘會加收 ₩50,000，拍攝時間也可能縮短。", en: "A 20-minute delay triggers a penalty and may shorten the shoot.", ko: "20분 지각 시 벌금과 시간 단축이 있습니다." } },
+      { title: { "zh-Hant": "12:45 - 13:00 出門最從容", en: "Leaving around 12:45 - 13:00 works well", ko: "12:45 - 13:00 출발이면 무난" }, desc: { "zh-Hant": "從弘大搭地鐵到安國，預留時間找店。", en: "Bukchon is easy to get turned around in, so getting there a bit early helps.", ko: "북촌은 길이 헷갈리기 쉬워서 조금 일찍 도착하는 편이 편합니다." } },
     ],
   },
   routeSteps: [
     { label: { "zh-Hant": "第 1 步", en: "Step 1", ko: "1단계" }, title: { "zh-Hant": "飯店", en: "Hotel", ko: "호텔" }, desc: { "zh-Hant": "洛卡斯提奇創作者小鎮西橋店", en: "Local Stitch Creator Town Seogyo", ko: "로컬스티치 크리에이터 타운 서교" } },
-    { label: { "zh-Hant": "第 2 步", en: "Step 2", ko: "2단계" }, title: { "zh-Hant": "車站", en: "Station", ko: "역" }, desc: { "zh-Hant": "弘大入口站", en: "Hongik Univ. Station", ko: "홍대입구역" } },
+    { label: { "zh-Hant": "第 2 步", en: "Step 2", ko: "2단계" }, title: { "zh-Hant": "弘大入口站 · 2 號線", en: "Hongik Univ. · Line 2", ko: "홍대입구역 · 2호선" }, desc: { "zh-Hant": "步行約 10 分鐘到站，搭至乙支路三街轉 3 號線。", en: "Walk 10 min, then change at Euljiro 3-ga for Line 3.", ko: "도보 10분, 을지로3가역에서 3호선 환승." } },
     { label: { "zh-Hant": "第 3 步", en: "Step 3", ko: "3단계" }, title: { "zh-Hant": "北村", en: "Bukchon", ko: "북촌" }, desc: { "zh-Hant": "安國站 2 號出口附近", en: "Near Anguk Station Exit 2", ko: "안국역 2번 출구 근처" } },
     { label: { "zh-Hant": "第 4 步", en: "Step 4", ko: "4단계" }, title: { "zh-Hant": "韓服店", en: "Hanbok shop", ko: "한복 매장" }, desc: { "zh-Hant": "옥한복", en: "Ok Hanbok", ko: "옥한복" } },
   ],
   routeTimeline: [
-    { time: "13:00", title: { "zh-Hant": "從飯店出發", en: "Leave hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大這個時間出門，整體步調最剛好。", en: "This timing works well.", ko: "이 시간쯤 출발하면 무난합니다." } },
-    { time: "13:40", title: { "zh-Hant": "抵達附近", en: "Arrive nearby", ko: "근처 도착" }, desc: { "zh-Hant": "先到安國附近，留一點找路和整理心情的空間。", en: "Keep buffer for finding the place.", ko: "길 찾기 버퍼 확보." } },
-    { time: "14:00", title: { "zh-Hant": "韓服預約", en: "Hanbok appointment", ko: "한복 예약" }, desc: { "zh-Hant": "準時到店，後面整段拍攝都會更從容。", en: "Be on time at the shop.", ko: "정시에 도착." } },
-    { time: "After", title: { "zh-Hant": "夜晚收尾", en: "Dinner / back up photos", ko: "저녁 / 사진 백업" }, desc: { "zh-Hant": "拍攝結束後先好好吃一頓晚餐，再把手機裡的照片慢慢備份，讓這一天安穩收進記憶裡。", en: "Dinner first, then back up phone photos.", ko: "식사 후 휴대폰 사진 백업." } },
+    { time: "12:45", title: { "zh-Hant": "從飯店出發", en: "Leave hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "最晚 13:00 離開飯店。", en: "This timing works well.", ko: "이 시간쯤 출발하면 무난합니다." } },
+    { time: "13:40", title: { "zh-Hant": "抵達附近", en: "Arrive nearby", ko: "근처 도착" }, desc: { "zh-Hant": "安國站 2 號出口步行約 5 至 8 分鐘。", en: "Keep buffer for finding the place.", ko: "길 찾기 버퍼 확보." } },
+    { time: "14:00", title: { "zh-Hant": "韓服預約", en: "Hanbok appointment", ko: "한복 예약" }, desc: { "zh-Hant": "옥한복 · 妝髮、換裝與拍攝", en: "Be on time at the shop.", ko: "정시에 도착." } },
+    { time: "After", title: { "zh-Hant": "夜晚收尾", en: "Dinner / back up photos", ko: "저녁 / 사진 백업" }, desc: { "zh-Hant": "安國晚餐，回飯店備份照片。", en: "Dinner first, then back up phone photos.", ko: "식사 후 휴대폰 사진 백업." } },
   ],
   routeCards: [
     { title: { "zh-Hant": "地鐵", en: "Subway", ko: "지하철" }, start: { "zh-Hant": "飯店", en: "Hotel", ko: "호텔" }, destination: { "zh-Hant": "安國 / 北村", en: "Anguk / Bukchon", ko: "안국 / 북촌" }, duration: { "zh-Hant": "35-45 分鐘", en: "35-45 min", ko: "35-45분" }, cost: { "zh-Hant": "省一點", en: "Lower cost", ko: "비용 적게" }, useCase: { "zh-Hant": "平穩走法", en: "Easy standard route", ko: "무난한 이동" }, desc: { "zh-Hant": "弘大入口站 → 2 號線 → 乙支路 3 街 → 3 號線 → 安國站。", en: "Hongik Univ. Station → Line 2 → Euljiro 3-ga → Line 3 → Anguk.", ko: "홍대입구역 → 2호선 → 을지로3가 → 3호선 → 안국역." }, href: "https://www.google.com/maps/search/%EC%98%A5%ED%95%9C%EB%B3%B5/" },
@@ -641,15 +641,15 @@ const data = {
     { item: { "zh-Hant": "飯店", en: "Hotel", ko: "호텔" }, krw: COSTS.hotelTwdTotal * rates.TWD.krwPerUnit, original: "NT$19,247", note: { "zh-Hant": "5 晚 2 人", en: "5 nights for 2", ko: "5박 2인" } },
     { item: { "zh-Hant": "機票（每人）", en: "Flight (per person)", ko: "항공권(1인)" }, krw: COSTS.flightTwdPerPerson * rates.TWD.krwPerUnit, original: "NT$12,718", note: { "zh-Hant": "每人票價", en: "Fare per traveler", ko: "1인 항공권" } },
     { item: { "zh-Hant": "機票（兩人）", en: "Flights (2 travelers)", ko: "항공권(2인)" }, krw: COSTS.flightTwdPerPerson * COSTS.travelers * rates.TWD.krwPerUnit, original: "NT$25,436", note: { "zh-Hant": "兩人合計", en: "Total for two", ko: "2인 합계" } },
-    { item: { "zh-Hant": "交通", en: "Transportation", ko: "교통" }, krw: COSTS.transportKrw, original: "120,000 KRW", note: { "zh-Hant": "地鐵 / 計程車抓法", en: "Subway / taxi planning", ko: "지하철 / 택시 예상" } },
+    { item: { "zh-Hant": "交通", en: "Transportation", ko: "교통" }, krw: COSTS.transportKrw, original: "120,000 KRW", note: { "zh-Hant": "地鐵與計程車", en: "Subway / taxi planning", ko: "지하철 / 택시 예상" } },
     { item: { "zh-Hant": "餐食", en: "Food", ko: "식비" }, krw: COSTS.foodKrw, original: "360,000 KRW", note: { "zh-Hant": "兩人粗估", en: "Planning estimate for two", ko: "2인 예상" } },
-    { item: { "zh-Hant": "購物", en: "Shopping", ko: "쇼핑" }, krw: COSTS.shoppingKrw, original: "250,000 KRW", note: { "zh-Hant": "彈性抓法", en: "Flexible placeholder", ko: "유동적 가정" } },
+    { item: { "zh-Hant": "購物", en: "Shopping", ko: "쇼핑" }, krw: COSTS.shoppingKrw, original: "250,000 KRW", note: { "zh-Hant": "兩人預估", en: "Flexible placeholder", ko: "유동적 가정" } },
   ],
   itinerary: [
     {
       day: { "zh-Hant": "第 1 天", en: "Day 1", ko: "1일차" },
       date: "2026-05-15",
-      plan: { "zh-Hant": "初抵首爾，從弘大的夜色慢慢進入旅程", en: "Arrive, check in, and have dinner around Hongdae", ko: "도착 후 체크인, 홍대 근처에서 저녁" },
+      plan: { "zh-Hant": "弘大的第一晚", en: "Arrive, check in, and have dinner around Hongdae", ko: "도착 후 체크인, 홍대 근처에서 저녁" },
       location: { "zh-Hant": "仁川機場 → 弘大", en: "Incheon → Hongdae", ko: "인천공항 → 홍대" },
       area: { "zh-Hant": "弘大", en: "Hongdae", ko: "홍대" },
       image: {
@@ -663,25 +663,25 @@ const data = {
       transport: { "zh-Hant": "搭 AREX、機場巴士或計程車都可以，先把行李送進飯店，再用步行把夜晚留給弘大。", en: "AREX / airport bus / taxi, then drop bags at the hotel", ko: "AREX / 공항버스 / 택시로 이동 후 호텔 체크인" },
       reminder: { "zh-Hant": "第一晚不另外拉遠區域，把晚餐、便利店補貨和熟悉住宿周邊都留在弘大，整體會比較順。", en: "Keep the first evening local and use Hongdae for dinner and quick essentials.", ko: "첫날은 멀리 이동하지 말고 홍대에서 저녁과 간단한 장보기를 해결하는 편이 좋습니다." },
       foodPlan: [
-        { label: { "zh-Hant": "夜晚餐桌", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "弘大 / 延南洞一帶", en: "Hongdae / Yeonnam-dong", ko: "홍대 / 연남동" }, note: { "zh-Hant": "第一晚就近找一間順眼的餐廳，不用特地追名店，舒服吃完最重要。", en: "Keep the first dinner close to the hotel and easy to access.", ko: "첫날 저녁은 숙소 근처에서 편하게 들어갈 수 있는 곳 위주가 좋습니다." } },
-        { label: { "zh-Hant": "晚點小歇", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "延南洞巷內咖啡店", en: "Yeonnam-dong cafe lane", ko: "연남동 골목 카페" }, note: { "zh-Hant": "如果還有精神，可以挑一間安靜的咖啡店坐一下，再慢慢走回飯店。", en: "If you still have energy, stop by one cafe before heading back.", ko: "여유가 있으면 카페 한 곳 정도 들렀다가 돌아오면 됩니다." } },
+        { label: { "zh-Hant": "晚餐", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "弘大 / 延南洞一帶", en: "Hongdae / Yeonnam-dong", ko: "홍대 / 연남동" }, note: { "zh-Hant": "入住後就近吃碗湯飯。", en: "Keep the first dinner close to the hotel and easy to access.", ko: "첫날 저녁은 숙소 근처에서 편하게 들어갈 수 있는 곳 위주가 좋습니다." } },
+        { label: { "zh-Hant": "晚點小歇", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "延南洞巷內咖啡店", en: "Yeonnam-dong cafe lane", ko: "연남동 골목 카페" }, note: { "zh-Hant": "若還有店營業，喝杯咖啡再回西橋洞。", en: "If you still have energy, stop by one cafe before heading back.", ko: "여유가 있으면 카페 한 곳 정도 들렀다가 돌아오면 됩니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "京義線林道公園", en: "Gyeongui Line Forest Park", ko: "경의선숲길" }, note: { "zh-Hant": "傍晚散步很順，第一天拍街景也不費力。", en: "Easy for an evening walk and light first-day street shots.", ko: "저녁 산책과 첫날 가벼운 거리 사진에 잘 맞습니다." } },
-        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "AK& 弘大", en: "AK& Hongdae", ko: "AK& 홍대" }, note: { "zh-Hant": "最後補貨或簡單逛街都方便。", en: "Good for quick browsing and picking up anything you still need.", ko: "가볍게 둘러보거나 필요한 것을 보충하기 좋습니다." } },
-        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "延南洞主街", en: "Yeonnam-dong main lanes", ko: "연남동 메인 골목" }, note: { "zh-Hant": "第一晚最適合用來熟悉住宿周邊。", en: "A comfortable way to get familiar with the neighborhood on night one.", ko: "첫날 숙소 주변 감을 잡기에 가장 무난한 구역입니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "京義線林道公園", en: "Gyeongui Line Forest Park", ko: "경의선숲길" }, note: { "zh-Hant": "沿林道走一段，拍街口的燈光。", en: "Easy for an evening walk and light first-day street shots.", ko: "저녁 산책과 첫날 가벼운 거리 사진에 잘 맞습니다." } },
+        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "AK& 弘大", en: "AK& Hongdae", ko: "AK& 홍대" }, note: { "zh-Hant": "抵達較晚可留到回程日。", en: "Good for quick browsing and picking up anything you still need.", ko: "가볍게 둘러보거나 필요한 것을 보충하기 좋습니다." } },
+        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "延南洞主街", en: "Yeonnam-dong main lanes", ko: "연남동 메인 골목" }, note: { "zh-Hant": "晚餐後散步的另一個選擇。", en: "A comfortable way to get familiar with the neighborhood on night one.", ko: "첫날 숙소 주변 감을 잡기에 가장 무난한 구역입니다." } },
       ],
       timeline: [
-        { time: "19:05", title: { "zh-Hant": "抵達仁川機場", en: "Arrive at Incheon", ko: "인천 도착" }, desc: { "zh-Hant": "在機場完成入境與取行李，也順手把網路、交通卡這些旅途基本功準備好。", en: "Clear immigration, collect luggage, and sort out data and transit.", ko: "입국과 수하물 수령 후 데이터와 교통카드를 정리합니다." } },
-        { time: "20:15", title: { "zh-Hant": "前往弘大飯店", en: "Transfer to Hongdae hotel", ko: "홍대 숙소로 이동" }, desc: { "zh-Hant": "先直奔飯店，把長途移動的疲憊留在這一段，接下來就能把步調慢下來。", en: "Head straight to the hotel by the easiest route and check in first.", ko: "가장 편한 동선으로 바로 호텔로 이동해 먼저 체크인합니다." } },
-        { time: "21:15", title: { "zh-Hant": "弘大夜晚散步", en: "Dinner and a short Hongdae walk", ko: "홍대 저녁과 가벼운 산책" }, desc: { "zh-Hant": "晚餐後沿著弘大或延南洞慢慢走一小段，讓首爾的第一個夜晚自然展開。", en: "After dinner, take an easy walk around Yeonnam-dong or the main Hongdae streets.", ko: "식사 후 연남동이나 홍대 메인 거리 쪽을 가볍게 둘러봅니다." } },
-        { time: "22:30", title: { "zh-Hant": "回飯店休息", en: "Return to hotel", ko: "호텔 복귀" }, desc: { "zh-Hant": "早點回房，替接下來幾天留住體力，也讓旅程從一個舒服的夜晚開始。", en: "Turn in early so the next day starts cleanly.", ko: "다음 날 일정을 위해 일찍 숙소로 돌아옵니다." } },
+        { time: "19:05", title: { "zh-Hant": "抵達仁川機場", en: "Arrive at Incheon", ko: "인천 도착" }, desc: { "zh-Hant": "入境、領行李，確認手機網路與交通卡。", en: "Clear immigration, collect luggage, and sort out data and transit.", ko: "입국과 수하물 수령 후 데이터와 교통카드를 정리합니다." } },
+        { time: "20:15", title: { "zh-Hant": "前往弘大飯店", en: "Transfer to Hongdae hotel", ko: "홍대 숙소로 이동" }, desc: { "zh-Hant": "搭 AREX 普通列車到弘大入口站，再步行或搭車到 Local Stitch。", en: "Head straight to the hotel by the easiest route and check in first.", ko: "가장 편한 동선으로 바로 호텔로 이동해 먼저 체크인합니다." } },
+        { time: "21:15", title: { "zh-Hant": "弘大夜晚散步", en: "Dinner and a short Hongdae walk", ko: "홍대 저녁과 가벼운 산책" }, desc: { "zh-Hant": "入住後在弘大吃晚餐。若還有精神，往延南洞走一小段。", en: "After dinner, take an easy walk around Yeonnam-dong or the main Hongdae streets.", ko: "식사 후 연남동이나 홍대 메인 거리 쪽을 가볍게 둘러봅니다." } },
+        { time: "22:30", title: { "zh-Hant": "回飯店休息", en: "Return to hotel", ko: "호텔 복귀" }, desc: { "zh-Hant": "從弘大步行回 Local Stitch。", en: "Turn in early so the next day starts cleanly.", ko: "다음 날 일정을 위해 일찍 숙소로 돌아옵니다." } },
       ],
     },
     {
       day: { "zh-Hant": "第 2 天", en: "Day 2", ko: "2일차" },
       date: "2026-05-16",
-      plan: { "zh-Hant": "漢南洞的展覽、街景與午後咖啡", en: "Hannam-dong + Leeum + cafes", ko: "한남동 + 리움 + 카페" },
+      plan: { "zh-Hant": "漢南洞，從美術館到巷口書店", en: "Hannam-dong + Leeum + cafes", ko: "한남동 + 리움 + 카페" },
       location: { "zh-Hant": "漢江鎮 / 漢南洞", en: "Hangangjin / Hannam-dong", ko: "한강진 / 한남동" },
       area: { "zh-Hant": "漢南洞", en: "Hannam-dong", ko: "한남동" },
       image: {
@@ -695,27 +695,27 @@ const data = {
       transport: { "zh-Hant": "搭地鐵到漢江鎮最順，之後主要靠步行穿過漢南洞，這樣比較能感受到街區本身的節奏。", en: "Take the subway to Hangangjin Station and walk the area slowly", ko: "한강진역으로 가서 천천히 걷는 일정이 잘 맞습니다." },
       reminder: { "zh-Hant": "把 Leeum 放在前半段，接著一路往漢南洞主街與咖啡店延伸，整天的路線會很自然。", en: "Starting with Leeum makes the rest of Hannam flow naturally.", ko: "리움을 앞에 두면 이후 한남동 메인 거리와 카페 쪽으로 자연스럽게 이어집니다." },
       foodPlan: [
-        { label: { "zh-Hant": "晨間補給", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "漢江鎮站周邊", en: "Around Hangangjin Station", ko: "한강진역 근처" }, note: { "zh-Hant": "先吃點東西再進 Leeum，整體開場會更從容。", en: "Have brunch before Leeum for the cleanest start.", ko: "브런치를 먼저 먹고 리움으로 들어가는 흐름이 가장 편합니다." } },
-        { label: { "zh-Hant": "午後小歇", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "Blue Square Book Park 一帶", en: "Blue Square / Book Park area", ko: "블루스퀘어 / 북파크" }, note: { "zh-Hant": "看完展後接書店或咖啡，剛好把這天的氣氛拉得更安靜一點。", en: "A bookstore or coffee stop after the museum fits the mood of this day well.", ko: "미술관 이후 서점이나 카페를 붙이면 하루 분위기가 자연스럽습니다." } },
-        { label: { "zh-Hant": "夜晚餐桌", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "弘大回程晚餐", en: "Dinner back in Hongdae", ko: "홍대 복귀 저녁" }, note: { "zh-Hant": "晚上回弘大吃飯，比留在漢南洞更能保留一點輕鬆收尾的感覺。", en: "Dinner back in Hongdae keeps the evening easier than staying out in Hannam.", ko: "저녁은 한남동보다 홍대로 돌아와 먹는 편이 더 편합니다." } },
+        { label: { "zh-Hant": "早午餐", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "漢江鎮站周邊", en: "Around Hangangjin Station", ko: "한강진역 근처" }, note: { "zh-Hant": "若趕著入館，可改在看完展後用餐。", en: "Have brunch before Leeum for the cleanest start.", ko: "브런치를 먼저 먹고 리움으로 들어가는 흐름이 가장 편합니다." } },
+        { label: { "zh-Hant": "下午茶", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "Blue Square Book Park 一帶", en: "Blue Square / Book Park area", ko: "블루스퀘어 / 북파크" }, note: { "zh-Hant": "看完展，去書店坐坐。", en: "A bookstore or coffee stop after the museum fits the mood of this day well.", ko: "미술관 이후 서점이나 카페를 붙이면 하루 분위기가 자연스럽습니다." } },
+        { label: { "zh-Hant": "晚餐", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "弘大回程晚餐", en: "Dinner back in Hongdae", ko: "홍대 복귀 저녁" }, note: { "zh-Hant": "從漢江鎮回弘大吃晚餐。", en: "Dinner back in Hongdae keeps the evening easier than staying out in Hannam.", ko: "저녁은 한남동보다 홍대로 돌아와 먹는 편이 더 편합니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "Leeum Museum 外觀與入口", en: "Leeum Museum exterior", ko: "리움미술관 외관" }, note: { "zh-Hant": "建築線條很乾淨，拍照也比較有質感。", en: "The architecture gives you a refined photo backdrop.", ko: "건축선이 깔끔해서 사진 톤도 좋게 나옵니다." } },
-        { type: { "zh-Hant": "咖啡 / 書店", en: "Coffee / books", ko: "카페 / 서점" }, title: { "zh-Hant": "Blue Square Book Park", en: "Blue Square Book Park", ko: "블루스퀘어 북파크" }, note: { "zh-Hant": "如果想要安靜一點的停留點，這裡很適合。", en: "A good stop if you want something slower and quieter.", ko: "조금 더 조용한 머무름이 필요하면 이쪽이 잘 맞습니다." } },
-        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "漢南洞主街", en: "Hannam-dong main street", ko: "한남동 메인 거리" }, note: { "zh-Hant": "選物店與街景集中，整體散步感很好。", en: "The boutiques and street atmosphere hold together nicely here.", ko: "편집숍과 거리 분위기가 한데 모여 있어 걷기 좋습니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "Leeum Museum 外觀與入口", en: "Leeum Museum exterior", ko: "리움미술관 외관" }, note: { "zh-Hant": "入口的石牆和建築轉角適合拍人像。", en: "The architecture gives you a refined photo backdrop.", ko: "건축선이 깔끔해서 사진 톤도 좋게 나옵니다." } },
+        { type: { "zh-Hant": "咖啡 / 書店", en: "Coffee / books", ko: "카페 / 서점" }, title: { "zh-Hant": "Blue Square Book Park", en: "Blue Square Book Park", ko: "블루스퀘어 북파크" }, note: { "zh-Hant": "逛書店，休息一下再下坡。", en: "A good stop if you want something slower and quieter.", ko: "조금 더 조용한 머무름이 필요하면 이쪽이 잘 맞습니다." } },
+        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "漢南洞主街", en: "Hannam-dong main street", ko: "한남동 메인 거리" }, note: { "zh-Hant": "沿街多是服飾和生活選物。", en: "The boutiques and street atmosphere hold together nicely here.", ko: "편집숍과 거리 분위기가 한데 모여 있어 걷기 좋습니다." } },
       ],
       timeline: [
-        { time: "09:30", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大往漢江鎮移動，讓這一天從比較安靜的城區氣氛開始。", en: "Leave Hongdae and head toward Hangangjin Station.", ko: "홍대에서 출발해 한강진역으로 이동합니다." } },
-        { time: "10:30", title: { "zh-Hant": "Leeum Museum", en: "Leeum Museum", ko: "리움미술관" }, desc: { "zh-Hant": "先用展覽和建築把一天打開，節奏會比一開始就逛街更耐看。", en: "Start with the museum for a slower, more grounded opening to the day.", ko: "미술관부터 보고 하루의 리듬을 차분하게 시작합니다." } },
-        { time: "13:00", title: { "zh-Hant": "漢南洞午間風味", en: "Lunch in Hannam-dong", ko: "한남동 점심" }, desc: { "zh-Hant": "午餐後順著街區一路散步，不用回頭，這天的動線會很漂亮。", en: "Have lunch nearby and continue walking the neighborhood without backtracking.", ko: "근처에서 점심을 먹고 그대로 메인 거리 산책으로 이어가면 됩니다." } },
-        { time: "15:00", title: { "zh-Hant": "街景、選物與咖啡", en: "Shops and cafes", ko: "편집숍과 카페" }, desc: { "zh-Hant": "午後把時間留給漢南洞最迷人的街景，慢慢逛、慢慢坐，才是這區最好的打開方式。", en: "Spend the afternoon on Hannam’s street atmosphere, shops, and one comfortable cafe.", ko: "오후는 한남동 거리 분위기와 편집숍, 카페 한 곳에 여유를 두는 구성이 좋습니다." } },
-        { time: "18:30", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "傍晚回到飯店周邊，把晚餐留給熟悉的街口，也讓整天自然收尾。", en: "Head back toward Hongdae for dinner and an easy evening.", ko: "저녁에는 홍대로 돌아와 편하게 마무리합니다." } },
+        { time: "09:30", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "搭地鐵到漢江鎮站。時間充裕的話，在站旁吃早午餐。", en: "Leave Hongdae and head toward Hangangjin Station.", ko: "홍대에서 출발해 한강진역으로 이동합니다." } },
+        { time: "10:30", title: { "zh-Hant": "Leeum Museum", en: "Leeum Museum", ko: "리움미술관" }, desc: { "zh-Hant": "進展廳前，從入口看看幾棟建築交會的線條。特展票另行確認。", en: "Start with the museum for a slower, more grounded opening to the day.", ko: "미술관부터 보고 하루의 리듬을 차분하게 시작합니다." } },
+        { time: "13:00", title: { "zh-Hant": "漢南洞午餐", en: "Lunch in Hannam-dong", ko: "한남동 점심" }, desc: { "zh-Hant": "午餐選在漢南洞主街，飯後沿坡道逛服飾店。", en: "Have lunch nearby and continue walking the neighborhood without backtracking.", ko: "근처에서 점심을 먹고 그대로 메인 거리 산책으로 이어가면 됩니다." } },
+        { time: "15:00", title: { "zh-Hant": "街景、選物與咖啡", en: "Shops and cafes", ko: "편집숍과 카페" }, desc: { "zh-Hant": "逛到 Blue Square 一帶，找間咖啡店坐坐。", en: "Spend the afternoon on Hannam’s street atmosphere, shops, and one comfortable cafe.", ko: "오후는 한남동 거리 분위기와 편집숍, 카페 한 곳에 여유를 두는 구성이 좋습니다." } },
+        { time: "18:30", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "從漢江鎮站搭地鐵回弘大，在飯店附近吃晚餐。", en: "Head back toward Hongdae for dinner and an easy evening.", ko: "저녁에는 홍대로 돌아와 편하게 마무리합니다." } },
       ],
     },
     {
       day: { "zh-Hant": "第 3 天", en: "Day 3", ko: "3일차" },
       date: "2026-05-17",
-      plan: { "zh-Hant": "狎鷗亭與江南，一整天的都會步調", en: "Apgujeong + Gangnam + COEX", ko: "압구정 + 강남 + 코엑스" },
+      plan: { "zh-Hant": "狎鷗亭的櫥窗與星光圖書館", en: "Apgujeong + Gangnam + COEX", ko: "압구정 + 강남 + 코엑스" },
       location: { "zh-Hant": "狎鷗亭羅德奧 / 江南", en: "Apgujeong Rodeo / Gangnam", ko: "압구정로데오 / 강남" },
       area: { "zh-Hant": "狎鷗亭 · 江南", en: "Apgujeong · Gangnam", ko: "압구정 · 강남" },
       image: {
@@ -726,30 +726,30 @@ const data = {
       rhythm: { "zh-Hant": "這一天的主題比較鮮明，是首爾偏都會感的一面。從狎鷗亭的街區質感一路延伸到江南與 COEX，上午偏逛街、午後偏室內與咖啡，節奏會一路往熱鬧推進。", en: "This day is strongest when Apgujeong and Gangnam are treated as one line, then closed out at COEX.", ko: "압구정과 강남을 한 축으로 묶고 마지막에 코엑스로 마무리하는 흐름이 가장 자연스럽습니다." },
       hotelFlow: { "zh-Hant": "從弘大出發進江南區，晚上再回到弘大，讓白天和夜晚各自留在適合的區域。", en: "Start from Hongdae into southern Seoul, then return to Hongdae at night.", ko: "홍대에서 강남권으로 들어갔다가 저녁에는 다시 홍대로 돌아오는 구성입니다." },
       costKrw: 150000,
-      transport: { "zh-Hant": "上午先走狎鷗亭與江南主軸，下午再順勢往 COEX 收尾，動線最乾淨。", en: "Start with Apgujeong in the morning, then move to COEX", ko: "오전은 압구정, 오후는 코엑스로 이어가면 됩니다." },
+      transport: { "zh-Hant": "上午先走狎鷗亭與江南主軸，下午再順勢往 COEX 星光圖書館，動線最乾淨。", en: "Start with Apgujeong in the morning, then move to COEX", ko: "오전은 압구정, 오후는 코엑스로 이어가면 됩니다." },
       reminder: { "zh-Hant": "狎鷗亭、江南和 COEX 本來就在同一條軸線上，中間不要再插進北邊區域，整天才會有完整感。", en: "Apgujeong and COEX already share the same overall direction, so avoid detouring north in the middle.", ko: "압구정과 코엑스는 같은 방향축이라 중간에 북쪽 지역을 끼우지 않는 편이 좋습니다." },
       foodPlan: [
-        { label: { "zh-Hant": "晨間補給", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "狎鷗亭羅德奧站周邊", en: "Around Apgujeong Rodeo Station", ko: "압구정로데오역 주변" }, note: { "zh-Hant": "早午餐放在這一帶最自然，吃完就能直接走進狎鷗亭的街區節奏。", en: "Brunch works naturally here before moving straight into shopping.", ko: "브런치를 이 구역에 두면 이후 쇼핑 동선으로 바로 이어가기 좋습니다." } },
-        { label: { "zh-Hant": "午後小歇", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "VIEW376", en: "VIEW376", ko: "VIEW376" }, note: { "zh-Hant": "如果下午想找一個能稍微坐下來的地方，這裡很適合把節奏放慢一下。", en: "A good afternoon stop if you want a cafe with a more open view.", ko: "오후에 전망이 있는 카페 한 곳을 넣고 싶을 때 잘 맞습니다." } },
-        { label: { "zh-Hant": "夜晚餐桌", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "COEX / 三成洞一帶", en: "COEX / Samseong-dong", ko: "코엑스 / 삼성동" }, note: { "zh-Hant": "把晚餐留在 COEX 一帶，剛好替這一天的都會感作結，再從容回弘大。", en: "Dinner near COEX makes for a clean finish before heading back.", ko: "코엑스 근처에서 저녁을 먹고 바로 홍대로 돌아오면 됩니다." } },
+        { label: { "zh-Hant": "早午餐", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "狎鷗亭羅德奧站周邊", en: "Around Apgujeong Rodeo Station", ko: "압구정로데오역 주변" }, note: { "zh-Hant": "早午餐後從羅德奧街開始逛。", en: "Brunch works naturally here before moving straight into shopping.", ko: "브런치를 이 구역에 두면 이후 쇼핑 동선으로 바로 이어가기 좋습니다." } },
+        { label: { "zh-Hant": "下午茶", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "VIEW376", en: "VIEW376", ko: "VIEW376" }, note: { "zh-Hant": "想看窗外風景，可以在這裡喝咖啡。", en: "A good afternoon stop if you want a cafe with a more open view.", ko: "오후에 전망이 있는 카페 한 곳을 넣고 싶을 때 잘 맞습니다." } },
+        { label: { "zh-Hant": "晚餐", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "COEX / 三成洞一帶", en: "COEX / Samseong-dong", ko: "코엑스 / 삼성동" }, note: { "zh-Hant": "晚餐後從三成站回弘大。", en: "Dinner near COEX makes for a clean finish before heading back.", ko: "코엑스 근처에서 저녁을 먹고 바로 홍대로 돌아오면 됩니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "狎鷗亭羅德奧街", en: "Apgujeong Rodeo Street", ko: "압구정로데오 거리" }, note: { "zh-Hant": "這區最適合做今天的前半段主軸。", en: "This is the strongest first-half anchor for the day.", ko: "오늘 전반부의 중심축으로 가장 잘 맞는 구역입니다." } },
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "Starfield Library", en: "Starfield Library", ko: "별마당도서관" }, note: { "zh-Hant": "進 COEX 後最有代表性的畫面點。", en: "One of the most iconic visual stops once you reach COEX.", ko: "코엑스 안에서 가장 상징적인 화면 포인트입니다." } },
-        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "VIEW376", en: "VIEW376", ko: "VIEW376" }, note: { "zh-Hant": "如果下午想坐一下，這裡比商場裡更有切換感。", en: "If you want a break in the afternoon, this feels more distinct than staying inside the mall.", ko: "오후에 잠깐 쉬고 싶다면 몰 안보다 분위기 전환이 잘 됩니다." } },
+        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "狎鷗亭羅德奧街", en: "Apgujeong Rodeo Street", ko: "압구정로데오 거리" }, note: { "zh-Hant": "服飾店集中在主街和兩側的小巷。", en: "This is the strongest first-half anchor for the day.", ko: "오늘 전반부의 중심축으로 가장 잘 맞는 구역입니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "Starfield Library", en: "Starfield Library", ko: "별마당도서관" }, note: { "zh-Hant": "從二樓取景，可以拍到書牆的弧線。", en: "One of the most iconic visual stops once you reach COEX.", ko: "코엑스 안에서 가장 상징적인 화면 포인트입니다." } },
+        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "VIEW376", en: "VIEW376", ko: "VIEW376" }, note: { "zh-Hant": "出發前確認位置與營業時間。", en: "If you want a break in the afternoon, this feels more distinct than staying inside the mall.", ko: "오후에 잠깐 쉬고 싶다면 몰 안보다 분위기 전환이 잘 됩니다." } },
       ],
       timeline: [
-        { time: "10:00", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大一路往狎鷗亭移動，這天的城市感會從這一段慢慢展開。", en: "Leave Hongdae and go straight to the Apgujeong Rodeo area.", ko: "홍대에서 출발해 압구정로데오 일대로 바로 들어갑니다." } },
-        { time: "11:00", title: { "zh-Hant": "狎鷗亭主街散步", en: "Apgujeong street walk", ko: "압구정 메인 거리 산책" }, desc: { "zh-Hant": "先把上午留給狎鷗亭的街景與選店，讓都會感從比較從容的步調開始。", en: "Start with the main streets and shops while the area still feels easier.", ko: "이 구역은 조금 일찍 시작하면 훨씬 여유롭게 보기 좋습니다." } },
-        { time: "13:30", title: { "zh-Hant": "江南午間風味", en: "Lunch in Gangnam", ko: "강남 점심" }, desc: { "zh-Hant": "中午往江南主街延伸，午餐後就能自然接進更熱鬧的商場與街區。", en: "After lunch, move further into the main Gangnam commercial area.", ko: "점심 후에는 강남 메인 상권 쪽으로 자연스럽게 넘어가면 됩니다." } },
-        { time: "16:00", title: { "zh-Hant": "COEX 收尾", en: "COEX wrap-up", ko: "코엑스 마무리" }, desc: { "zh-Hant": "把下午尾段交給 COEX，無論逛書店、商場或找間咖啡店坐下來都很順。", en: "Use COEX as the later stop for shopping, bookstore time, or just an indoor finish.", ko: "오후 후반은 코엑스에서 마무리하면 쇼핑이나 서점 동선이 편합니다." } },
-        { time: "19:30", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "晚上回到飯店附近，把熱鬧留在白天，夜晚再慢慢收回自己的步調。", en: "Head back to Hongdae for a softer finish to the day.", ko: "저녁에는 홍대로 돌아와 다음 날까지 무리 없게 마무리합니다." } },
+        { time: "10:00", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大搭地鐵到狎鷗亭羅德奧站。", en: "Leave Hongdae and go straight to the Apgujeong Rodeo area.", ko: "홍대에서 출발해 압구정로데오 일대로 바로 들어갑니다." } },
+        { time: "11:00", title: { "zh-Hant": "狎鷗亭主街散步", en: "Apgujeong street walk", ko: "압구정 메인 거리 산책" }, desc: { "zh-Hant": "沿羅德奧街看櫥窗、逛服飾店，想喝咖啡可留意 VIEW376。", en: "Start with the main streets and shops while the area still feels easier.", ko: "이 구역은 조금 일찍 시작하면 훨씬 여유롭게 보기 좋습니다." } },
+        { time: "13:30", title: { "zh-Hant": "江南午餐", en: "Lunch in Gangnam", ko: "강남 점심" }, desc: { "zh-Hant": "在江南吃午餐，再往三成洞方向走。", en: "After lunch, move further into the main Gangnam commercial area.", ko: "점심 후에는 강남 메인 상권 쪽으로 자연스럽게 넘어가면 됩니다." } },
+        { time: "16:00", title: { "zh-Hant": "COEX 收尾", en: "COEX wrap-up", ko: "코엑스 마무리" }, desc: { "zh-Hant": "星光圖書館在 COEX 裡。拍完書牆，晚餐也可留在商場附近。", en: "Use COEX as the later stop for shopping, bookstore time, or just an indoor finish.", ko: "오후 후반은 코엑스에서 마무리하면 쇼핑이나 서점 동선이 편합니다." } },
+        { time: "19:30", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "從三成站搭地鐵回弘大入口站，再步行回飯店。", en: "Head back to Hongdae for a softer finish to the day.", ko: "저녁에는 홍대로 돌아와 다음 날까지 무리 없게 마무리합니다." } },
       ],
     },
     {
       day: { "zh-Hant": "第 4 天", en: "Day 4", ko: "4일차" },
       date: "2026-05-18",
-      plan: { "zh-Hant": "展覽與聖水，留給午後最輕鬆的街區散步", en: "Your exhibition + Seongsu", ko: "보고 싶은 전시 + 성수" },
+      plan: { "zh-Hant": "聖水咖啡街與首爾林", en: "Your exhibition + Seongsu", ko: "보고 싶은 전시 + 성수" },
       location: { "zh-Hant": "聖水洞 / 首爾林", en: "Seongsu / Seoul Forest", ko: "성수 / 서울숲" },
       area: { "zh-Hant": "聖水洞", en: "Seongsu", ko: "성수" },
       image: {
@@ -763,27 +763,27 @@ const data = {
       transport: { "zh-Hant": "把展覽放在前半天或中午前後，接著一路往聖水延伸，這天的動線會最流暢。", en: "Put the exhibition around midday, then build Seongsu around it", ko: "전시는 점심 전후에 넣고 앞뒤로 성수를 붙이면 자연스럽습니다." },
       reminder: { "zh-Hant": "如果展覽其實在江南，和前一天互換會更合理；如果在城東或市中心，這樣的安排就很順。", en: "If the exhibition is in Gangnam, consider swapping with the previous day; if it is east or central, this structure works well.", ko: "전시가 강남권이면 전날과 바꾸는 편이 낫고, 성동이나 종로권이면 지금 구조가 잘 맞습니다." },
       foodPlan: [
-        { label: { "zh-Hant": "晨間補給", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "展覽附近先吃", en: "Eat near the exhibition first", ko: "전시 근처에서 먼저 식사" }, note: { "zh-Hant": "先把展覽看完，下午再把時間完整留給聖水，會更有餘裕。", en: "Finish the exhibition first, then give the afternoon fully to Seongsu.", ko: "전시를 먼저 끝내고 오후는 성수에 집중하는 편이 좋습니다." } },
-        { label: { "zh-Hant": "午後小歇", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "聖水咖啡街", en: "Seongsu cafe streets", ko: "성수 카페거리" }, note: { "zh-Hant": "這區很適合挑一間咖啡店坐下來，讓下午的節奏慢慢鬆開。", en: "This area is best for a slower cafe break in the afternoon.", ko: "오후에 천천히 카페 한 곳에 머물기 좋은 구역입니다." } },
-        { label: { "zh-Hant": "夜晚餐桌", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "聖水 / 首爾林周邊", en: "Seongsu / Seoul Forest", ko: "성수 / 서울숲" }, note: { "zh-Hant": "晚上留在這區吃完再回弘大，整天會有比較完整的收尾感。", en: "Staying in the district for dinner gives the day a cleaner finish.", ko: "저녁도 이 구역에서 먹고 돌아오면 하루 흐름이 훨씬 자연스럽습니다." } },
+        { label: { "zh-Hant": "早午餐", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "展覽附近先吃", en: "Eat near the exhibition first", ko: "전시 근처에서 먼저 식사" }, note: { "zh-Hant": "依展場位置決定早餐地點。", en: "Finish the exhibition first, then give the afternoon fully to Seongsu.", ko: "전시를 먼저 끝내고 오후는 성수에 집중하는 편이 좋습니다." } },
+        { label: { "zh-Hant": "下午茶", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "聖水咖啡街", en: "Seongsu cafe streets", ko: "성수 카페거리" }, note: { "zh-Hant": "午餐後挑間咖啡店分一份甜點。", en: "This area is best for a slower cafe break in the afternoon.", ko: "오후에 천천히 카페 한 곳에 머물기 좋은 구역입니다." } },
+        { label: { "zh-Hant": "晚餐", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "聖水 / 首爾林周邊", en: "Seongsu / Seoul Forest", ko: "성수 / 서울숲" }, note: { "zh-Hant": "選聖水或首爾林附近用餐，再搭車回弘大。", en: "Staying in the district for dinner gives the day a cleaner finish.", ko: "저녁도 이 구역에서 먹고 돌아오면 하루 흐름이 훨씬 자연스럽습니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "首爾林", en: "Seoul Forest", ko: "서울숲" }, note: { "zh-Hant": "如果想讓聖水這天有一點留白，這裡最適合收尾。", en: "If you want a little breathing room in the day, this is the best soft finish.", ko: "성수 일정에 여백을 주고 싶다면 여기서 마무리하는 구성이 가장 좋습니다." } },
-        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "聖水主街 / 演武場街", en: "Seongsu main streets / Yeonmujang-gil", ko: "성수 메인 거리 / 연무장길" }, note: { "zh-Hant": "逛街、看快閃和街景都集中在這裡。", en: "Shops, pop-ups, and the main street mood are all concentrated here.", ko: "편집숍, 팝업, 거리 분위기가 이 축에 모여 있습니다." } },
-        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "聖水咖啡街", en: "Seongsu cafe streets", ko: "성수 카페거리" }, note: { "zh-Hant": "拍照感和停留感都很強，適合慢慢挑。", en: "A good area for both visuals and relaxed cafe time.", ko: "사진 느낌도 좋고 카페에 오래 머물기에도 잘 맞는 구역입니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "首爾林", en: "Seoul Forest", ko: "서울숲" }, note: { "zh-Hant": "午後樹蔭下適合拍散步照。", en: "If you want a little breathing room in the day, this is the best soft finish.", ko: "성수 일정에 여백을 주고 싶다면 여기서 마무리하는 구성이 가장 좋습니다." } },
+        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "聖水主街 / 演武場街", en: "Seongsu main streets / Yeonmujang-gil", ko: "성수 메인 거리 / 연무장길" }, note: { "zh-Hant": "沿街看快閃店的櫥窗。", en: "Shops, pop-ups, and the main street mood are all concentrated here.", ko: "편집숍, 팝업, 거리 분위기가 이 축에 모여 있습니다." } },
+        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "聖水咖啡街", en: "Seongsu cafe streets", ko: "성수 카페거리" }, note: { "zh-Hant": "老建築的外牆和街角都適合拍照。", en: "A good area for both visuals and relaxed cafe time.", ko: "사진 느낌도 좋고 카페에 오래 머물기에도 잘 맞는 구역입니다." } },
       ],
       timeline: [
-        { time: "10:00", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "先往展覽所在區域，或直接往聖水移動，讓這一天從比較輕鬆的城市步調開始。", en: "Head to the exhibition first, or go straight to Seongsu if it is nearby.", ko: "전시 장소로 먼저 가거나, 가까우면 바로 성수로 이동합니다." } },
-        { time: "11:30", title: { "zh-Hant": "看展", en: "Exhibition time", ko: "전시 관람" }, desc: { "zh-Hant": "把最想看的展放在前半天，先把注意力交給展覽，下午再回到街區散步。", en: "Place the exhibition in the first half of the day so the evening stays simple.", ko: "가장 보고 싶은 전시는 앞쪽에 두는 편이 저녁 동선을 단순하게 만듭니다." } },
-        { time: "14:00", title: { "zh-Hant": "聖水午間風味與散步", en: "Lunch and walk in Seongsu", ko: "성수 점심과 산책" }, desc: { "zh-Hant": "午餐後順著聖水主街慢慢走，選物店、街角小店和咖啡香都會一路跟著你。", en: "After lunch, move through Seongsu’s main streets, shops, and cafes.", ko: "점심 후에는 성수 메인 거리, 편집숍, 카페 쪽으로 이어가면 됩니다." } },
-        { time: "16:30", title: { "zh-Hant": "首爾林收尾", en: "Finish at Seoul Forest", ko: "서울숲 쪽으로 마무리" }, desc: { "zh-Hant": "下午後段把節奏放慢，留一點空白給首爾林，這天會收得特別舒服。", en: "Seoul Forest is a good final stop if you want the day to soften toward evening.", ko: "오후 후반을 조금 느슨하게 마무리하고 싶다면 서울숲이 잘 맞습니다." } },
-        { time: "19:00", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "晚餐可以留在聖水，也可以回弘大再吃，讓一天在自己喜歡的節奏裡慢慢收尾。", en: "Either have dinner in Seongsu first or head back to Hongdae for the evening.", ko: "저녁은 성수에서 먹고 돌아오거나, 홍대로 돌아와 마무리해도 괜찮습니다." } },
+        { time: "10:00", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大出發。展場地址與入場時段尚待確認。", en: "Head to the exhibition first, or go straight to Seongsu if it is nearby.", ko: "전시 장소로 먼저 가거나, 가까우면 바로 성수로 이동합니다." } },
+        { time: "11:30", title: { "zh-Hant": "看展", en: "Exhibition time", ko: "전시 관람" }, desc: { "zh-Hant": "暫定上午看展，結束後再前往聖水。", en: "Place the exhibition in the first half of the day so the evening stays simple.", ko: "가장 보고 싶은 전시는 앞쪽에 두는 편이 저녁 동선을 단순하게 만듭니다." } },
+        { time: "14:00", title: { "zh-Hant": "聖水午餐與散步", en: "Lunch and walk in Seongsu", ko: "성수 점심과 산책" }, desc: { "zh-Hant": "午餐後逛演武場街的快閃店，在咖啡街挑間店吃甜點。", en: "After lunch, move through Seongsu’s main streets, shops, and cafes.", ko: "점심 후에는 성수 메인 거리, 편집숍, 카페 쪽으로 이어가면 됩니다." } },
+        { time: "16:30", title: { "zh-Hant": "首爾林散步", en: "Finish at Seoul Forest", ko: "서울숲 쪽으로 마무리" }, desc: { "zh-Hant": "從街邊店舖轉進林蔭步道，趁天色還亮拍照。", en: "Seoul Forest is a good final stop if you want the day to soften toward evening.", ko: "오후 후반을 조금 느슨하게 마무리하고 싶다면 서울숲이 잘 맞습니다." } },
+        { time: "19:00", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "晚餐可在聖水吃，或搭地鐵回弘大再吃。", en: "Either have dinner in Seongsu first or head back to Hongdae for the evening.", ko: "저녁은 성수에서 먹고 돌아오거나, 홍대로 돌아와 마무리해도 괜찮습니다." } },
       ],
     },
     {
       day: { "zh-Hant": "第 5 天", en: "Day 5", ko: "5일차" },
       date: "2026-05-19",
-      plan: { "zh-Hant": "北村與韓服的一天，把畫面留給韓屋與宮牆", en: "Bukchon + hanbok shoot + palace exterior photos", ko: "북촌 + 한복 촬영 + 경복궁 외부 촬영" },
+      plan: { "zh-Hant": "北村韓服與景福宮外拍", en: "Bukchon + hanbok shoot + palace exterior photos", ko: "북촌 + 한복 촬영 + 경복궁 외부 촬영" },
       location: { "zh-Hant": "安國 / 北村 / 光化門", en: "Anguk / Bukchon / Gwanghwamun", ko: "안국 / 북촌 / 광화문" },
       area: { "zh-Hant": "北村 · 景福宮", en: "Bukchon · Gyeongbokgung", ko: "북촌 · 경복궁" },
       image: {
@@ -797,27 +797,27 @@ const data = {
       transport: { "zh-Hant": "建議 13:00 前從飯店出發，先進北村與安國一帶，把拍攝前的節奏留得從容一點。", en: "Leave before 13:00 and get into Bukchon first", ko: "13:00 전에 출발해서 먼저 북촌 쪽에 도착하면 됩니다." },
       reminder: { "zh-Hant": "景福宮週二不開放宮內參觀，不過外圍宮牆、光化門與北村街景已經很夠拍，也更適合把節奏放在畫面上。", en: "Since the palace interior is closed on Tuesday, the exterior and Gwanghwamun side are enough for this day.", ko: "화요일이라 궁 내부는 들어가지 않고, 외부와 광화문 주변만으로도 충분히 좋은 화면이 나옵니다." },
       foodPlan: [
-        { label: { "zh-Hant": "出發前小歇", en: "Before heading out", ko: "출발 전" }, title: { "zh-Hant": "弘大簡單吃 / 喝咖啡", en: "A light coffee or bite in Hongdae", ko: "홍대에서 가볍게 커피 / 식사" }, note: { "zh-Hant": "這天中午才出發，先在飯店附近慢慢整理好狀態，再出門會更好拍。", en: "Since you head out around midday, start with something light near the hotel.", ko: "정오 무렵 출발이라 숙소 근처에서 가볍게 정리하고 나가는 편이 좋습니다." } },
-        { label: { "zh-Hant": "午後空檔", en: "Afternoon", ko: "오후" }, title: { "zh-Hant": "安國 / 北村附近咖啡", en: "Coffee around Anguk / Bukchon", ko: "안국 / 북촌 카페" }, note: { "zh-Hant": "如果拍攝中段有空檔，可以在這區短暫坐一下，讓節奏慢慢接回來。", en: "If there is a gap in the shoot, this is the best place for a short cafe stop.", ko: "촬영 중간에 여유가 생기면 이 근처에서 잠깐 쉬기 좋습니다." } },
-        { label: { "zh-Hant": "夜晚餐桌", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "光化門 / 安國一帶", en: "Gwanghwamun / Anguk", ko: "광화문 / 안국" }, note: { "zh-Hant": "拍完後直接在附近吃飯最順，也能把這一天的情緒慢慢收進夜色裡。", en: "Dinner nearby after the shoot is smoother than rushing back first.", ko: "촬영 후 바로 근처에서 저녁을 먹는 편이 훨씬 자연스럽습니다." } },
+        { label: { "zh-Hant": "出發前小歇", en: "Before heading out", ko: "출발 전" }, title: { "zh-Hant": "弘大簡單吃 / 喝咖啡", en: "A light coffee or bite in Hongdae", ko: "홍대에서 가볍게 커피 / 식사" }, note: { "zh-Hant": "離開飯店前吃早午餐。", en: "Since you head out around midday, start with something light near the hotel.", ko: "정오 무렵 출발이라 숙소 근처에서 가볍게 정리하고 나가는 편이 좋습니다." } },
+        { label: { "zh-Hant": "午後空檔", en: "Afternoon", ko: "오후" }, title: { "zh-Hant": "安國 / 北村附近咖啡", en: "Coffee around Anguk / Bukchon", ko: "안국 / 북촌 카페" }, note: { "zh-Hant": "若換裝前有空檔，可在店旁喝咖啡。", en: "If there is a gap in the shoot, this is the best place for a short cafe stop.", ko: "촬영 중간에 여유가 생기면 이 근처에서 잠깐 쉬기 좋습니다." } },
+        { label: { "zh-Hant": "晚餐", en: "Dinner", ko: "저녁" }, title: { "zh-Hant": "光化門 / 安國一帶", en: "Gwanghwamun / Anguk", ko: "광화문 / 안국" }, note: { "zh-Hant": "拍攝結束後就近吃晚餐。", en: "Dinner nearby after the shoot is smoother than rushing back first.", ko: "촬영 후 바로 근처에서 저녁을 먹는 편이 훨씬 자연스럽습니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "北村韓屋村", en: "Bukchon Hanok Village", ko: "북촌한옥마을" }, note: { "zh-Hant": "韓服拍攝最核心的街景會在這裡。", en: "This is the visual heart of the hanbok shoot day.", ko: "한복 촬영일의 가장 핵심적인 거리 풍경은 이쪽에 있습니다." } },
-        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "光化門廣場", en: "Gwanghwamun Square", ko: "광화문광장" }, note: { "zh-Hant": "如果想接比較開闊的畫面，這裡最好用。", en: "If you want a wider, more open visual finish, this is the place.", ko: "조금 더 넓고 열린 장면을 원하면 이쪽이 가장 좋습니다." } },
-        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "安國 / 三清洞周邊", en: "Anguk / Samcheong-dong", ko: "안국 / 삼청동 주변" }, note: { "zh-Hant": "拍攝前後都適合慢慢走，和北村動線也接得上。", en: "This works well before or after the shoot and flows naturally with Bukchon.", ko: "촬영 전후로 천천히 걷기 좋고 북촌과도 자연스럽게 이어집니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "北村韓屋村", en: "Bukchon Hanok Village", ko: "북촌한옥마을" }, note: { "zh-Hant": "以屋瓦和巷道為背景，避開住家門口。", en: "This is the visual heart of the hanbok shoot day.", ko: "한복 촬영일의 가장 핵심적인 거리 풍경은 이쪽에 있습니다." } },
+        { type: { "zh-Hant": "好拍照", en: "Photo", ko: "포토" }, title: { "zh-Hant": "光化門廣場", en: "Gwanghwamun Square", ko: "광화문광장" }, note: { "zh-Hant": "廣場視野開闊，可以拍到宮門全景。", en: "If you want a wider, more open visual finish, this is the place.", ko: "조금 더 넓고 열린 장면을 원하면 이쪽이 가장 좋습니다." } },
+        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "安國 / 三清洞周邊", en: "Anguk / Samcheong-dong", ko: "안국 / 삼청동 주변" }, note: { "zh-Hant": "拍完若還有時間，沿三清洞散步。", en: "This works well before or after the shoot and flows naturally with Bukchon.", ko: "촬영 전후로 천천히 걷기 좋고 북촌과도 자연스럽게 이어집니다." } },
       ],
       timeline: [
-        { time: "12:45", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "從弘大往安國移動，讓自己在進入拍攝前先慢慢進入這一區的氣氛。", en: "Leave Hongdae and head into Anguk and Bukchon first.", ko: "홍대에서 출발해 안국과 북촌 쪽으로 먼저 이동합니다." } },
-        { time: "13:40", title: { "zh-Hant": "抵達安國 / 北村", en: "Arrive in Anguk / Bukchon", ko: "안국 / 북촌 도착" }, desc: { "zh-Hant": "先花一點時間熟悉街區位置，等心情沉下來，再往韓服店移動。", en: "Use the buffer to settle into the area before moving toward the shop.", ko: "구역 감을 먼저 잡고 한복 매장으로 이동합니다." } },
-        { time: "14:00", title: { "zh-Hant": "韓服拍攝", en: "Hanbok appointment", ko: "한복 촬영" }, desc: { "zh-Hant": "整段畫面會集中在北村的巷弄、韓屋街景與景福宮外圍，把這一天完整留給鏡頭。", en: "The main visual route stays around Bukchon, the hanok alleys, and the palace exterior.", ko: "촬영 동선은 북촌, 한옥 골목, 경복궁 외부에 집중합니다." } },
-        { time: "17:30", title: { "zh-Hant": "光化門 / 安國晚餐", en: "Dinner near Gwanghwamun or Anguk", ko: "광화문 / 안국 저녁" }, desc: { "zh-Hant": "拍攝後就在附近吃晚餐，把畫面留在腦海裡，也讓夜晚有個柔和的收尾。", en: "Have dinner nearby after the shoot, then head back and sort photos later.", ko: "촬영 후에는 근처에서 저녁을 먹고 돌아와 사진을 정리하면 됩니다." } },
-        { time: "20:00", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "晚上回到飯店後，把照片備份好，也替隔天留一點安靜整理的時間。", en: "Return to the hotel and use the night to back up photos and reset for the next day.", ko: "숙소로 돌아와 사진을 백업하고 다음 날 흐름을 정리합니다." } },
+        { time: "12:45", title: { "zh-Hant": "從飯店出發", en: "Leave the hotel", ko: "호텔 출발" }, desc: { "zh-Hant": "步行至弘大入口站，搭 2 號線到乙支路三街，轉 3 號線。", en: "Leave Hongdae and head into Anguk and Bukchon first.", ko: "홍대에서 출발해 안국과 북촌 쪽으로 먼저 이동합니다." } },
+        { time: "13:40", title: { "zh-Hant": "抵達安國 / 北村", en: "Arrive in Anguk / Bukchon", ko: "안국 / 북촌 도착" }, desc: { "zh-Hant": "安國站 2 號出口出站，步行約 5 至 8 分鐘到 옥한복。", en: "Use the buffer to settle into the area before moving toward the shop.", ko: "구역 감을 먼저 잡고 한복 매장으로 이동합니다." } },
+        { time: "14:00", title: { "zh-Hant": "韓服拍攝", en: "Hanbok appointment", ko: "한복 촬영" }, desc: { "zh-Hant": "妝髮、換裝後到北村取景。景福宮安排宮牆外拍。", en: "The main visual route stays around Bukchon, the hanok alleys, and the palace exterior.", ko: "촬영 동선은 북촌, 한옥 골목, 경복궁 외부에 집중합니다." } },
+        { time: "17:30", title: { "zh-Hant": "光化門 / 安國晚餐", en: "Dinner near Gwanghwamun or Anguk", ko: "광화문 / 안국 저녁" }, desc: { "zh-Hant": "依拍攝結束時間，在安國或光化門附近吃飯。", en: "Have dinner nearby after the shoot, then head back and sort photos later.", ko: "촬영 후에는 근처에서 저녁을 먹고 돌아와 사진을 정리하면 됩니다." } },
+        { time: "20:00", title: { "zh-Hant": "回弘大", en: "Return to Hongdae", ko: "홍대로 복귀" }, desc: { "zh-Hant": "搭地鐵回弘大，回房後備份照片。", en: "Return to the hotel and use the night to back up photos and reset for the next day.", ko: "숙소로 돌아와 사진을 백업하고 다음 날 흐름을 정리합니다." } },
       ],
     },
     {
       day: { "zh-Hant": "第 6 天", en: "Day 6", ko: "6일차" },
       date: "2026-05-20",
-      plan: { "zh-Hant": "最後半天留給弘大，慢慢把首爾收進行李裡", en: "Check out, do last shopping in Hongdae, then head to the airport", ko: "체크아웃 후 홍대에서 마지막 쇼핑, 공항 이동" },
+      plan: { "zh-Hant": "延南洞早午餐，弘大回程", en: "Check out, do last shopping in Hongdae, then head to the airport", ko: "체크아웃 후 홍대에서 마지막 쇼핑, 공항 이동" },
       location: { "zh-Hant": "弘大 → 仁川機場", en: "Hongdae → Incheon", ko: "홍대 → 인천공항" },
       area: { "zh-Hant": "弘大", en: "Hongdae", ko: "홍대" },
       image: {
@@ -831,19 +831,19 @@ const data = {
       transport: { "zh-Hant": "退房後就待在弘大一帶，傍晚再往機場移動，這樣最穩也最輕鬆。", en: "Stay around Hongdae after check-out, then head to the airport in the evening", ko: "체크아웃 후에는 홍대 근처에 있다가 저녁에 공항으로 가면 됩니다." },
       reminder: { "zh-Hant": "回程 20:05 起飛，最後半天以舒服收尾為主，不建議再跨區折返。", en: "With a 20:05 departure, the final half day is better as a soft finish without crossing the city again.", ko: "20:05 비행편이라 마지막 반나절은 무리하지 않고 편하게 마무리하는 편이 좋습니다." },
       foodPlan: [
-        { label: { "zh-Hant": "晨間補給", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "弘大 / 延南洞", en: "Hongdae / Yeonnam-dong", ko: "홍대 / 연남동" }, note: { "zh-Hant": "最後一頓留在熟悉的街區最舒服，也比較有旅程慢慢收尾的感覺。", en: "A final meal in a familiar neighborhood makes the last day feel easier.", ko: "마지막 식사는 익숙한 구역에 두는 편이 훨씬 편합니다." } },
-        { label: { "zh-Hant": "午後小歇", en: "Afternoon coffee", ko: "오후 카페" }, title: { "zh-Hant": "弘大主街或京義線林道", en: "Main Hongdae streets or Gyeongui Line park", ko: "홍대 메인 거리 / 경의선숲길" }, note: { "zh-Hant": "取行李前找一個舒服的停留點坐一下，替首爾留一個安靜的句點。", en: "One last easy cafe stop is enough before picking up luggage.", ko: "짐 찾기 전에 카페 한 곳 정도로 마무리하면 충분합니다." } },
+        { label: { "zh-Hant": "早午餐", en: "Brunch", ko: "브런치" }, title: { "zh-Hant": "弘大 / 延南洞", en: "Hongdae / Yeonnam-dong", ko: "홍대 / 연남동" }, note: { "zh-Hant": "早餐和午餐合併，留時間回飯店取行李。", en: "A final meal in a familiar neighborhood makes the last day feel easier.", ko: "마지막 식사는 익숙한 구역에 두는 편이 훨씬 편합니다." } },
+        { label: { "zh-Hant": "下午茶", en: "Afternoon coffee", ko: "오후 카페" }, title: { "zh-Hant": "弘大主街或京義線林道", en: "Main Hongdae streets or Gyeongui Line park", ko: "홍대 메인 거리 / 경의선숲길" }, note: { "zh-Hant": "在林道旁休息，確認回程車班。", en: "One last easy cafe stop is enough before picking up luggage.", ko: "짐 찾기 전에 카페 한 곳 정도로 마무리하면 충분합니다." } },
       ],
       areaPicks: [
-        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "AK& 弘大", en: "AK& Hongdae", ko: "AK& 홍대" }, note: { "zh-Hant": "最後採買很方便，也離飯店不遠。", en: "Convenient for last shopping and still close to the hotel.", ko: "마지막 쇼핑하기 좋고 숙소와도 가깝습니다." } },
-        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "京義線林道公園", en: "Gyeongui Line Forest Park", ko: "경의선숲길" }, note: { "zh-Hant": "如果不想再逛商場，這裡最適合最後半天。", en: "If you do not want more indoor shopping, this is the best light option.", ko: "쇼핑보다 가벼운 산책이 좋다면 마지막 반나절은 여기 쪽이 잘 맞습니다." } },
-        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "延南洞咖啡街", en: "Yeonnam-dong cafe streets", ko: "연남동 카페거리" }, note: { "zh-Hant": "離飯店近，也適合在出發前留一點餘裕。", en: "Close to the hotel and easy to fit in before heading out.", ko: "숙소와 가깝고 출발 전 여유를 두기에도 좋습니다." } },
+        { type: { "zh-Hant": "逛街", en: "Shopping", ko: "쇼핑" }, title: { "zh-Hant": "AK& 弘大", en: "AK& Hongdae", ko: "AK& 홍대" }, note: { "zh-Hant": "集中買齊美妝與伴手禮。", en: "Convenient for last shopping and still close to the hotel.", ko: "마지막 쇼핑하기 좋고 숙소와도 가깝습니다." } },
+        { type: { "zh-Hant": "散步", en: "Walk", ko: "산책" }, title: { "zh-Hant": "京義線林道公園", en: "Gyeongui Line Forest Park", ko: "경의선숲길" }, note: { "zh-Hant": "不逛商場的話，沿林道走回弘大。", en: "If you do not want more indoor shopping, this is the best light option.", ko: "쇼핑보다 가벼운 산책이 좋다면 마지막 반나절은 여기 쪽이 잘 맞습니다." } },
+        { type: { "zh-Hant": "咖啡", en: "Coffee", ko: "카페" }, title: { "zh-Hant": "延南洞咖啡街", en: "Yeonnam-dong cafe streets", ko: "연남동 카페거리" }, note: { "zh-Hant": "最後一杯咖啡留在延南洞。", en: "Close to the hotel and easy to fit in before heading out.", ko: "숙소와 가깝고 출발 전 여유를 두기에도 좋습니다." } },
       ],
       timeline: [
-        { time: "09:30", title: { "zh-Hant": "飯店退房", en: "Check out of the hotel", ko: "호텔 체크아웃" }, desc: { "zh-Hant": "先把行李整理好，讓最後半天不用再被零碎事情打斷。", en: "Get luggage sorted first and keep the rest of the day close to the hotel area.", ko: "짐을 먼저 정리하고 남은 일정은 홍대 근처로 두는 편이 좋습니다." } },
-        { time: "11:00", title: { "zh-Hant": "弘大最後散步", en: "Last walk around Hongdae", ko: "홍대 마지막 산책" }, desc: { "zh-Hant": "把最後想補買的東西、最後一頓早午餐，和對這趟旅程的小小留戀，都留在這一段。", en: "Use this time for final shopping and one last brunch or cafe stop.", ko: "마지막 쇼핑과 브런치, 카페 한 곳 정도를 여기서 마무리하면 됩니다." } },
-        { time: "16:30", title: { "zh-Hant": "回飯店附近取行李", en: "Pick up luggage", ko: "짐 찾기" }, desc: { "zh-Hant": "回到飯店附近，把出發前的節奏慢慢收齊，再準備往機場去。", en: "Return near the hotel, collect luggage, and set up the airport transfer.", ko: "숙소 쪽으로 돌아와 짐을 찾고 공항 이동을 준비합니다." } },
-        { time: "17:30", title: { "zh-Hant": "前往仁川機場", en: "Head to Incheon Airport", ko: "인천공항으로 이동" }, desc: { "zh-Hant": "傍晚出發最穩，也替這趟首爾旅程留下從容的最後一段路。", en: "Leaving in the early evening gives enough room for airport procedures and evening traffic.", ko: "초저녁에 출발하면 공항 수속과 저녁 이동 시간을 여유 있게 확보할 수 있습니다." } },
+        { time: "09:30", title: { "zh-Hant": "飯店退房", en: "Check out of the hotel", ko: "호텔 체크아웃" }, desc: { "zh-Hant": "先向櫃檯確認能否寄放行李及取件時間。", en: "Get luggage sorted first and keep the rest of the day close to the hotel area.", ko: "짐을 먼저 정리하고 남은 일정은 홍대 근처로 두는 편이 좋습니다." } },
+        { time: "11:00", title: { "zh-Hant": "弘大最後散步", en: "Last walk around Hongdae", ko: "홍대 마지막 산책" }, desc: { "zh-Hant": "延南洞吃早午餐，沿京義線林道走回弘大，最後一趟採買留在 AK&。", en: "Use this time for final shopping and one last brunch or cafe stop.", ko: "마지막 쇼핑과 브런치, 카페 한 곳 정도를 여기서 마무리하면 됩니다." } },
+        { time: "16:30", title: { "zh-Hant": "回飯店附近取行李", en: "Pick up luggage", ko: "짐 찾기" }, desc: { "zh-Hant": "原訂這時取行李。若要托運或辦退稅，建議提早取件。", en: "Return near the hotel, collect luggage, and set up the airport transfer.", ko: "숙소 쪽으로 돌아와 짐을 찾고 공항 이동을 준비합니다." } },
+        { time: "17:30", title: { "zh-Hant": "前往仁川機場", en: "Head to Incheon Airport", ko: "인천공항으로 이동" }, desc: { "zh-Hant": "原訂出發時間距離 20:05 起飛只有 2 小時 35 分。建議提前搭 AREX 普通列車往仁川第二航廈，預留車程及報到時間。", en: "Only 2 h 35 min until the 20:05 flight. Leave earlier for the airport train and check-in.", ko: "20:05 출발까지 2시간 35분 남습니다. 공항철도 이동과 수속을 위해 일찍 출발하세요." } },
       ],
     },
   ],
@@ -1049,7 +1049,7 @@ const itineraryGuide = {
     dining: { "zh-Hant": "弘大或延南洞晚餐＋一間安靜咖啡店", en: "Dinner in Hongdae or Yeonnam plus one easy cafe", ko: "홍대·연남동 저녁과 카페 한 곳" },
     shopping: { "zh-Hant": "便利店補貨、簡單逛弘大", en: "Convenience-store restock and light browsing", ko: "편의점 보충과 가벼운 홍대 둘러보기" },
     photo: { "zh-Hant": "弘大夜景與街口燈光", en: "Hongdae night streets", ko: "홍대 밤거리" },
-    preview: { "zh-Hant": "長途移動後，把第一晚留給弘大的街景和晚餐，讓旅程從一個不趕時間的夜晚開始。", en: "After the long transfer, let Hongdae carry the first dinner and first walk.", ko: "긴 이동 뒤에는 홍대의 저녁과 밤거리로 천천히 여행을 시작합니다." },
+    preview: { "zh-Hant": "仁川落地後搭機場鐵路進城。放好行李，晚餐就在弘大街角找。", en: "After the long transfer, let Hongdae carry the first dinner and first walk.", ko: "긴 이동 뒤에는 홍대의 저녁과 밤거리로 천천히 여행을 시작합니다." },
     quickHighlights: [
       { "zh-Hant": "弘大夜晚散步", en: "Hongdae night walk", ko: "홍대 밤 산책" },
       { "zh-Hant": "延南洞咖啡店", en: "Yeonnam cafe stop", ko: "연남동 카페" },
@@ -1074,7 +1074,7 @@ const itineraryGuide = {
     dining: { "zh-Hant": "漢江鎮早午餐＋弘大晚餐", en: "Brunch near Hangangjin and dinner back in Hongdae", ko: "한강진 브런치와 홍대 저녁" },
     shopping: { "zh-Hant": "漢南洞選物店、書店、小型品牌店", en: "Select shops, bookstores, and smaller labels", ko: "편집숍, 서점, 작은 브랜드" },
     photo: { "zh-Hant": "Leeum 建築線條與漢南洞街景", en: "Leeum architecture and Hannam streets", ko: "리움 건축과 한남동 거리" },
-    preview: { "zh-Hant": "這天適合慢一點，先用 Leeum 和建築把情緒定下來，再把午後留給漢南洞街區與咖啡店。", en: "Start with Leeum, then let Hannam and cafes soften the rest of the day.", ko: "리움으로 시작해 한남동 거리와 카페로 이어지는 느긋한 흐름입니다." },
+    preview: { "zh-Hant": "上午看 Leeum 的展，午後沿漢南洞的小坡逛選物店，在 Blue Square 翻幾本書。", en: "Start with Leeum, then let Hannam and cafes soften the rest of the day.", ko: "리움으로 시작해 한남동 거리와 카페로 이어지는 느긋한 흐름입니다." },
     quickHighlights: [
       { "zh-Hant": "Leeum Museum", en: "Leeum Museum", ko: "리움미술관" },
       { "zh-Hant": "Blue Square Book Park", en: "Book Park", ko: "북파크" },
@@ -1092,14 +1092,14 @@ const itineraryGuide = {
     ],
   },
   "2026-05-17": {
-    theme: { "zh-Hant": "狎鷗亭、江南與都會購物節奏", en: "Apgujeong and Gangnam shopping rhythm", ko: "압구정과 강남의 쇼핑 리듬" },
+    theme: { "zh-Hant": "狎鷗亭、江南與都會選物", en: "Apgujeong and Gangnam shopping rhythm", ko: "압구정과 강남의 쇼핑 리듬" },
     energy: { "zh-Hant": "偏累", en: "High", ko: "조금 높은 편" },
     shoes: { "zh-Hant": "一定要好走，包包越輕越好", en: "Very comfortable shoes, light bag", ko: "편한 신발과 가벼운 가방" },
     booking: { "zh-Hant": "無硬性預約，但熱門店面保留排隊彈性", en: "No fixed booking, but allow for waiting time", ko: "예약보다는 대기 여유가 필요" },
     dining: { "zh-Hant": "狎鷗亭早午餐＋COEX 周邊晚餐", en: "Brunch in Apgujeong and dinner around COEX", ko: "압구정 브런치와 코엑스 저녁" },
     shopping: { "zh-Hant": "服飾、美妝、選物與百貨動線", en: "Fashion, beauty, select shops, and mall stops", ko: "패션, 뷰티, 편집숍, 백화점" },
     photo: { "zh-Hant": "狎鷗亭街景與 Starfield Library", en: "Apgujeong streets and Starfield Library", ko: "압구정 거리와 별마당도서관" },
-    preview: { "zh-Hant": "這天偏都會感，把狎鷗亭與江南排成同一條路線，購物、美妝與咖啡都能收進來。", en: "This is the city-polish day: fashion, coffee, and malls in one line.", ko: "이번 일정에서 가장 도회적인 하루로, 쇼핑과 뷰티를 한 축으로 묶어둔 날입니다." },
+    preview: { "zh-Hant": "從羅德奧街的服飾小店走起，下午到 COEX，從樓上看整面弧形書牆。", en: "This is the city-polish day: fashion, coffee, and malls in one line.", ko: "이번 일정에서 가장 도회적인 하루로, 쇼핑과 뷰티를 한 축으로 묶어둔 날입니다." },
     quickHighlights: [
       { "zh-Hant": "狎鷗亭羅德奧", en: "Apgujeong Rodeo", ko: "압구정로데오" },
       { "zh-Hant": "江南主街", en: "Gangnam main streets", ko: "강남 메인 거리" },
@@ -1124,7 +1124,7 @@ const itineraryGuide = {
     dining: { "zh-Hant": "展覽周邊午餐＋聖水晚餐或回弘大", en: "Lunch near the exhibition and dinner in Seongsu or Hongdae", ko: "전시 주변 점심과 성수 또는 홍대 저녁" },
     shopping: { "zh-Hant": "選物店、快閃店、小型品牌", en: "Select shops, pop-ups, smaller brands", ko: "편집숍, 팝업, 작은 브랜드" },
     photo: { "zh-Hant": "聖水主街、首爾林、街角咖啡店", en: "Seongsu streets, Seoul Forest, and cafes", ko: "성수 거리, 서울숲, 카페" },
-    preview: { "zh-Hant": "把前半天留給最想看的展，下午再接聖水與首爾林，整天會有一種輕鬆但不空的城市感。", en: "Let the exhibition take the first half, then soften into Seongsu and Seoul Forest.", ko: "전시로 시작하고 성수와 서울숲으로 이어지는 느슨한 도시 산책의 날입니다." },
+    preview: { "zh-Hant": "上午的展覽地點待確認。午後逛演武場街，帶杯咖啡去首爾林。", en: "Let the exhibition take the first half, then soften into Seongsu and Seoul Forest.", ko: "전시로 시작하고 성수와 서울숲으로 이어지는 느슨한 도시 산책의 날입니다." },
     quickHighlights: [
       { "zh-Hant": "看展", en: "Exhibition time", ko: "전시 관람" },
       { "zh-Hant": "聖水主街", en: "Seongsu main streets", ko: "성수 메인 거리" },
@@ -1132,7 +1132,7 @@ const itineraryGuide = {
     ],
     flow: [
       { label: { "zh-Hant": "上午｜文化開場", en: "Morning", ko: "오전" }, title: { "zh-Hant": "先把注意力留給展覽", en: "Give the first half to the exhibition", ko: "전시에 먼저 집중" }, desc: { "zh-Hant": "展覽放前半天最剛好，下午就能把心情慢慢切回街區散步。", en: "Seeing the exhibition earlier keeps the rest of the day easier.", ko: "전시는 앞쪽에 두는 편이 이후 동선을 더 편하게 만들어 줍니다." } },
-      { label: { "zh-Hant": "中午｜午間風味", en: "Midday", ko: "점심" }, title: { "zh-Hant": "順著聖水一路吃進街景裡", en: "Let lunch lead into Seongsu’s streets", ko: "성수 거리로 이어지는 점심" }, desc: { "zh-Hant": "午餐後接主街最自然，剛好進入選物店和街角小店的節奏。", en: "Lunch works best as the handoff into Seongsu’s shops and side streets.", ko: "점심 뒤에 메인 거리와 편집숍으로 이어가면 흐름이 자연스럽습니다." } },
+      { label: { "zh-Hant": "中午｜午餐", en: "Midday", ko: "점심" }, title: { "zh-Hant": "順著聖水一路吃進街景裡", en: "Let lunch lead into Seongsu’s streets", ko: "성수 거리로 이어지는 점심" }, desc: { "zh-Hant": "午餐後接主街最自然，剛好進入選物店和街角小店的節奏。", en: "Lunch works best as the handoff into Seongsu’s shops and side streets.", ko: "점심 뒤에 메인 거리와 편집숍으로 이어가면 흐름이 자연스럽습니다." } },
       { label: { "zh-Hant": "下午｜街區散步", en: "Afternoon", ko: "오후" }, title: { "zh-Hant": "把咖啡、拍照與小採買留給聖水", en: "Use Seongsu for coffee, photos, and easy shopping", ko: "카페, 사진, 가벼운 쇼핑을 성수에" }, desc: { "zh-Hant": "這區最適合慢慢挑店，不必急著多跑幾個點。", en: "Seongsu feels better when you browse slowly instead of rushing.", ko: "성수는 여러 곳을 급히 도는 것보다 천천히 고르는 방식이 더 잘 어울립니다." } },
       { label: { "zh-Hant": "傍晚｜城市留白", en: "Evening", ko: "저녁 무렵" }, title: { "zh-Hant": "首爾林把這天收得很舒服", en: "Let Seoul Forest soften the ending", ko: "서울숲으로 부드럽게 마무리" }, desc: { "zh-Hant": "如果還有體力，留一段首爾林步道，整天會更完整。", en: "A walk through Seoul Forest gives the day a calm finish.", ko: "서울숲 산책을 덧붙이면 하루가 훨씬 부드럽게 끝납니다." } },
     ],
@@ -1149,7 +1149,7 @@ const itineraryGuide = {
     dining: { "zh-Hant": "出門前簡單吃，拍完在安國或光化門晚餐", en: "Light start, then dinner in Anguk or Gwanghwamun", ko: "가볍게 시작하고 안국·광화문 저녁" },
     shopping: { "zh-Hant": "今天不安排重購物，讓手上保持輕鬆", en: "Keep shopping light today", ko: "오늘은 쇼핑을 가볍게" },
     photo: { "zh-Hant": "北村巷弄、宮牆、光化門廣場", en: "Bukchon alleys, palace walls, Gwanghwamun", ko: "북촌 골목, 궁 담장, 광화문광장" },
-    preview: { "zh-Hant": "這天的主角不是景點數量，而是畫面。把時間留給北村、安國與景福宮外圍，整體會比硬塞更多地點好看很多。", en: "This day is about visuals, not how many places you can tick off.", ko: "이날은 장소 수보다 화면이 중요한 날입니다." },
+    preview: { "zh-Hant": "14:00 在 옥한복 換裝。週二景福宮休館，外景選北村巷弄與光化門一帶。", en: "This day is about visuals, not how many places you can tick off.", ko: "이날은 장소 수보다 화면이 중요한 날입니다." },
     quickHighlights: [
       { "zh-Hant": "옥한복 14:00", en: "Ok Hanbok at 14:00", ko: "옥한복 14:00" },
       { "zh-Hant": "北村韓屋巷弄", en: "Bukchon hanok lanes", ko: "북촌 한옥 골목" },
@@ -1174,7 +1174,7 @@ const itineraryGuide = {
     dining: { "zh-Hant": "最後一頓弘大早午餐＋咖啡", en: "One last Hongdae brunch and coffee", ko: "홍대 마지막 브런치와 커피" },
     shopping: { "zh-Hant": "補齊最後採買，不再開新區域", en: "Final shopping without opening a new district", ko: "새 구역 없이 마지막 쇼핑" },
     photo: { "zh-Hant": "弘大街口、延南洞與最後的城市小景", en: "Hongdae corners and the final street scenes", ko: "홍대와 연남동의 마지막 거리 장면" },
-    preview: { "zh-Hant": "最後半天適合留在熟悉的弘大，吃一頓舒服的早午餐、補齊最後採買，再慢慢往機場去。", en: "Stay with the familiar rhythm of Hongdae before heading to the airport.", ko: "익숙한 홍대의 리듬 속에서 천천히 마무리한 뒤 공항으로 향하는 날입니다." },
+    preview: { "zh-Hant": "早午餐後沿京義線林道散步。回飯店取行李，搭機場鐵路到仁川第二航廈。", en: "Stay with the familiar rhythm of Hongdae before heading to the airport.", ko: "익숙한 홍대의 리듬 속에서 천천히 마무리한 뒤 공항으로 향하는 날입니다." },
     quickHighlights: [
       { "zh-Hant": "弘大最後散步", en: "Final Hongdae walk", ko: "홍대 마지막 산책" },
       { "zh-Hant": "延南洞咖啡", en: "Yeonnam coffee", ko: "연남동 카페" },
@@ -1239,15 +1239,7 @@ function isSecondaryPage(page = state.page) {
 
 function updatePageChrome() {
   document.body.dataset.page = state.page;
-  const heroPagePill = document.getElementById("heroPagePill");
-  if (!heroPagePill) return;
-  if (state.page === "overview") {
-    heroPagePill.hidden = true;
-    heroPagePill.textContent = "";
-    return;
-  }
-  heroPagePill.hidden = false;
-  heroPagePill.textContent = getPageLabel(state.page);
+
 }
 
 function renderI18n() {
@@ -1296,85 +1288,16 @@ function renderHero() {
   updatePageChrome();
 }
 
-function renderKeyInfo() {
-  const keyInfoBar = document.getElementById("keyInfoBar");
-  if (!keyInfoBar) return;
-  keyInfoBar.innerHTML = data.keyInfo
-    .map(
-      (item) => `
-        <article class="key-info-card">
-          <div class="summary-label">${getText(item.label)}</div>
-          <div class="summary-value">${getText(item.value)}</div>
-          <div class="budget-original">${getText(item.note)}</div>
-        </article>
-      `
-    )
-    .join("");
-}
-
 function renderOverview() {
-  const overviewStory = document.getElementById("overviewStory");
-  const overviewThemeChips = document.getElementById("overviewThemeChips");
-  const journeyHighlights = document.getElementById("journeyHighlights");
-  const dayPreviewList = document.getElementById("dayPreviewList");
   const practicalInfo = document.getElementById("practicalInfo");
-
-  if (overviewStory) overviewStory.textContent = getText(overviewContent.story);
-  if (overviewThemeChips) {
-    overviewThemeChips.innerHTML = overviewContent.themes
-      .map((item) => `<span class="pill">${getText(item)}</span>`)
-      .join("");
-  }
-
-  if (journeyHighlights) {
-    journeyHighlights.innerHTML = overviewContent.highlights
-      .map(
-        (item) => `
-          <article class="highlight-card">
-            <div class="highlight-top">
-              <span class="progress-pill">${getText(item.tag)}</span>
-              <span class="date-label">${getText(item.date)}</span>
-            </div>
-            <h4>${getText(item.title)}</h4>
-            <p class="card-intro">${getText(item.desc)}</p>
-          </article>
-        `
-      )
-      .join("");
-  }
-
-  if (dayPreviewList) {
-    dayPreviewList.innerHTML = data.itinerary
-      .map((item, index) => {
-        const guide = getGuide(item);
-        return `
-          <article class="day-preview-card">
-            <div class="day-preview-top">
-              <div>
-                <div class="accordion-topline">
-                  <span class="day-chip">${getText(item.day)}</span>
-                  <span class="date-label">${item.date}</span>
-                </div>
-                <h4>${getText(item.plan)}</h4>
-              </div>
-              <button class="action-link preview-link" type="button" data-page-link="itinerary" data-itinerary-day="${index}" aria-label="${getPageAriaLabel("itinerary")}">${t[state.lang].openLink}</button>
-            </div>
-            <div class="preview-meta-row">
-              <span class="itinerary-area-chip">${getText(item.area)}</span>
-              <span class="progress-pill">${guide ? getText(guide.energy) : ""}</span>
-            </div>
-            <p class="card-intro">${guide ? getText(guide.preview) : getText(item.rhythm)}</p>
-            <div class="preview-points">
-              ${(guide?.quickHighlights || [])
-                .map((point) => `<span class="preview-point">${getText(point)}</span>`)
-                .join("")}
-            </div>
-          </article>
-        `;
-      })
-      .join("");
-  }
-
+  document.getElementById("dayPreviewList").innerHTML = data.itinerary.map((day, index) => `
+    <button class="chapter" type="button" data-page-link="itinerary" data-itinerary-day="${index}">
+      <img src="${day.image.src}" alt="" loading="lazy">
+      <span><small>0${index+1}　/　${day.date.slice(5).replace("-", ".")}　·　${getText(day.area)}</small>
+      <strong>${getText(day.plan)}</strong>
+      <span>${getText(getGuide(day).preview)}</span></span>
+      <b aria-hidden="true">↗</b>
+    </button>`).join("");
   if (practicalInfo) {
     practicalInfo.innerHTML = overviewContent.practical
       .map(
@@ -1459,11 +1382,13 @@ function renderItinerary() {
   const itineraryList = document.getElementById("itineraryList");
   const dayJumpNav = document.getElementById("dayJumpNav");
   if (!itineraryList) return;
+  const previous = [...itineraryList.querySelectorAll(".itinerary-card")];
+  const selected = Math.max(0, previous.findIndex(day => day.open));
   if (dayJumpNav) {
     dayJumpNav.innerHTML = data.itinerary
       .map(
         (item, index) => `
-          <button class="day-jump-button${index === 0 ? " active" : ""}" type="button" data-itinerary-day="${index}" aria-label="${getText(item.day)}：${getText(item.plan)}" ${index === 0 ? 'aria-current="true"' : ""}>
+          <button class="day-jump-button${index === selected ? " active" : ""}" type="button" data-itinerary-day="${index}" aria-label="${getText(item.day)}：${getText(item.plan)}" ${index === selected ? 'aria-current="true"' : ""}>
             <span>${getText(item.day)}</span>
             <small>${item.date.slice(5).replace("-", "/")}</small>
           </button>
@@ -1474,7 +1399,7 @@ function renderItinerary() {
   itineraryList.innerHTML = data.itinerary
     .map(
       (item, index) => `
-        <details class="itinerary-card" id="itinerary-day-${index + 1}" data-itinerary-index="${index}" ${index === 0 ? "open" : ""}>
+        <details class="itinerary-card" id="itinerary-day-${index + 1}" data-itinerary-index="${index}" ${index === selected ? "open" : ""}>
           <summary class="accordion-summary">
             <figure class="itinerary-cover">
               <img src="${item.image.src}" alt="${getText(item.image.alt)}" loading="lazy" />
@@ -1492,15 +1417,12 @@ function renderItinerary() {
           </summary>
           <div class="accordion-body">
             <div class="itinerary-quickline" aria-label="${getText({ "zh-Hant": "當日摘要", en: "Day summary", ko: "당일 요약" })}">
-              <div class="itinerary-quick-item"><div class="itinerary-meta-label">${getText({ "zh-Hant": "出發", en: "Leave", ko: "출발" })}</div><div class="itinerary-quick-value">${item.timeline[0]?.time || "-"}</div></div>
+              <div class="itinerary-quick-item"><div class="itinerary-meta-label">${index === 0 ? t[state.lang].arrivalText : getText({ "zh-Hant": "出發", en: "Leave", ko: "출발" })}</div><div class="itinerary-quick-value">${item.timeline[0]?.time || "-"}</div></div>
               <div class="itinerary-quick-item"><div class="itinerary-meta-label">${getText({ "zh-Hant": "區域", en: "Area", ko: "구역" })}</div><div class="itinerary-quick-value">${getText(item.area)}</div></div>
               <div class="itinerary-quick-item"><div class="itinerary-meta-label">${getText({ "zh-Hant": "節奏", en: "Pace", ko: "리듬" })}</div><div class="itinerary-quick-value">${getText(getGuide(item)?.energy || { "zh-Hant": "普通", en: "Moderate", ko: "보통" })}</div></div>
-              <div class="itinerary-quick-item"><div class="itinerary-meta-label">${t[state.lang].estimatedCostLabel}</div><div class="itinerary-quick-value">${formatCurrency(item.costKrw)}</div><div class="budget-original">${formatCurrency(item.costKrw, "KRW")}</div></div>
+              <div class="itinerary-quick-item"><div class="itinerary-meta-label">${t[state.lang].estimatedCostLabel}</div><div class="itinerary-quick-value">${formatCurrency(item.costKrw)}</div><div class="budget-original">${formatCurrency(item.costKrw, state.currency === "KRW" ? "TWD" : "KRW")}</div></div>
             </div>
-            <div class="itinerary-story-card">
-              <div class="itinerary-meta-label">${getText({ "zh-Hant": "今日導語", en: "Day note", ko: "오늘의 안내" })}</div>
-              <div class="itinerary-story-text">${getText(item.hotelFlow)}</div>
-            </div>
+            <div class="day-hint">${getText(getGuide(item).booking)} · ${getText(getGuide(item).shoes)}</div>
             <div class="itinerary-section-heading">
               <div class="itinerary-meta-label">${t[state.lang].todayRouteTitle}</div>
               <div class="itinerary-route-caption">${getText(item.location)}</div>
@@ -1520,25 +1442,12 @@ function renderItinerary() {
                 )
                 .join("")}
             </div>
-            <details class="itinerary-extra" ${window.matchMedia("(min-width: 768px)").matches ? "open" : ""}>
+            <details class="itinerary-extra" ${(previous[index]?.querySelector(".itinerary-extra")?.open ?? window.matchMedia("(min-width: 768px)").matches) ? "open" : ""}>
               <summary class="itinerary-extra-summary">
                 <span><strong>${t[state.lang].itineraryMoreTitle}</strong><small>${t[state.lang].itineraryMoreNote}</small></span>
                 <span class="itinerary-extra-chevron" aria-hidden="true"></span>
               </summary>
               <div class="itinerary-extra-body">
-                <div class="itinerary-flow-grid">
-                  ${(getGuide(item)?.flow || [])
-                    .map(
-                      (block) => `
-                        <article class="itinerary-flow-card">
-                          <div class="itinerary-meta-label">${getText(block.label)}</div>
-                          <div class="itinerary-curation-title">${getText(block.title)}</div>
-                          <div class="itinerary-curation-note">${getText(block.desc)}</div>
-                        </article>
-                      `
-                    )
-                    .join("")}
-                </div>
                 <div class="itinerary-curation-grid">
                   <article class="itinerary-curation-card">
                     <div class="itinerary-meta-label">${getText({ "zh-Hant": "今日餐桌", en: "Today’s table", ko: "오늘의 식탁" })}</div>
@@ -1574,7 +1483,7 @@ function renderItinerary() {
                     <div class="itinerary-meta-label">${getText({ "zh-Hant": "推薦採買", en: "Shopping notes", ko: "추천 쇼핑" })}</div>
                     <div class="itinerary-curation-list">
                       <div class="itinerary-curation-item">
-                        <div class="itinerary-curation-top"><span class="progress-pill">${getText({ "zh-Hant": "購物節奏", en: "Shopping rhythm", ko: "쇼핑 리듬" })}</span><span class="itinerary-curation-title">${getText(getGuide(item)?.shopping || { "zh-Hant": "", en: "", ko: "" })}</span></div>
+                        <div class="itinerary-curation-top"><span class="progress-pill">${getText({ "zh-Hant": "選物", en: "Shopping rhythm", ko: "쇼핑 리듬" })}</span><span class="itinerary-curation-title">${getText(getGuide(item)?.shopping || { "zh-Hant": "", en: "", ko: "" })}</span></div>
                         <div class="itinerary-curation-note">${getText(getGuide(item)?.photo || { "zh-Hant": "", en: "", ko: "" })}</div>
                       </div>
                     </div>
@@ -1605,7 +1514,7 @@ function openItineraryDay(index, { scroll = true } = {}) {
   cards.forEach((card, cardIndex) => {
     card.open = cardIndex === dayIndex;
   });
-  document.querySelectorAll("[data-itinerary-day]").forEach((button) => {
+  document.querySelectorAll("#dayJumpNav [data-itinerary-day]").forEach((button) => {
     const active = Number(button.dataset.itineraryDay) === dayIndex;
     button.classList.toggle("active", active);
     if (active) {
@@ -1653,10 +1562,10 @@ function renderHotel() {
   if (!hotelCard) return;
   hotelCard.innerHTML = `
     <h3>${getText(hotel.title)}</h3>
-    <p class="card-intro">${getText(hotel.subtitle)}</p>
+    <a class="action-link" href="https://www.google.com/maps/search/?api=1&query=Local+Stitch+Creator+Town+Seogyo+Seoul" target="_blank" rel="noopener noreferrer">${t[state.lang].mapsLabel} ↗</a>
     <div class="hotel-pill-row">${hotel.chips.map((chip) => `<span class="pill">${getText(chip)}</span>`).join("")}</div>
     <div class="price-stack">
-      ${hotel.notes.map((item) => `<div class="price-row"><div class="price-label">${getText(item.title)}</div><div class="price-value">${formatCurrency(item.krw)}</div><div class="budget-original">${formatCurrency(item.krw, "KRW")}</div></div>`).join("")}
+      ${hotel.notes.map((item) => `<div class="price-row"><div class="price-label">${getText(item.title)}</div><div class="price-value">${formatCurrency(item.krw)}</div><div class="budget-original">${formatCurrency(item.krw, state.currency === "KRW" ? "TWD" : "KRW")}</div></div>`).join("")}
     </div>
     <div class="bullet-stack">${hotel.copy.map((item) => `<article class="bullet-card"><div class="bullet-title">${getText(item.title)}</div><div class="bullet-desc">${getText(item.desc)}</div></article>`).join("")}</div>
     <div class="route-actions"><a class="action-link" href="${hotel.href}" target="_blank" rel="noopener noreferrer" aria-label="Agoda">Agoda</a></div>
@@ -1676,7 +1585,9 @@ function renderHanbok() {
       <div class="price-row"><div class="price-label">${t[state.lang].totalText}</div><div class="price-value">940,000 KRW</div></div>
       <div class="price-row"><div class="price-label">${t[state.lang].depositText}</div><div class="price-value">300 CNY</div></div>
     </div>
-    <div class="payment-note"><strong>${getText({ "zh-Hant": "內容包含", en: "Includes", ko: "포함 내용" })}</strong><div class="bullet-desc">${getText({ "zh-Hant": "200 張原片 + 12 張精修", en: "200 original photos + 12 retouched photos", ko: "원본 200장 + 보정 12장" })}</div></div>
+    <div class="payment-note"><strong>${getText(data.budgetSummary[1].label)} · ≈ ${formatCurrency(COSTS.hanbokRemainingKrw, "CNY")}</strong>
+    <p>≈ ₩880,000</p><button type="button" class="action-link" data-page-link="route">${t[state.lang].navRoute} →</button></div>
+
     <div class="include-chip-row">${data.hanbok.includes.map((item) => `<span class="include-chip">${getText(item)}</span>`).join("")}</div>
     <div class="warning-chip-row"><span class="warning-chip">${t[state.lang].surchargeText}</span><span class="warning-chip">${t[state.lang].cashText}</span></div>
   `;
@@ -1694,7 +1605,7 @@ function renderRoute() {
     .map((item) => `<article class="step-card"><div class="step-label">${getText(item.label)}</div><div class="bullet-title">${getText(item.title)}</div><div class="bullet-desc">${getText(item.desc)}</div></article>`)
     .join("");
   routeTimeline.innerHTML = data.routeTimeline
-    .map((item) => `<article class="timeline-card"><div class="timeline-time">${item.time}</div><div><div class="bullet-title">${getText(item.title)}</div><div class="timeline-desc">${getText(item.desc)}</div></div></article>`)
+    .map((item) => `<article class="timeline-card"><div class="timeline-time">${item.time === "After" ? getText({"zh-Hant":"拍攝後", en:"After", ko:"촬영 후"}) : item.time}</div><div><div class="bullet-title">${getText(item.title)}</div><div class="timeline-desc">${getText(item.desc)}</div></div></article>`)
     .join("");
   routeCards.innerHTML = data.routeCards
     .map(
@@ -1727,6 +1638,7 @@ function renderBudget() {
   const totalTripKrw = confirmedKrw + flexibleKrw;
   const perPersonKrw = totalTripKrw / COSTS.travelers;
   const selectedCurrency = state.currency;
+  const alternate = selectedCurrency === "KRW" ? "TWD" : "KRW";
   const selectedHeadingMap = {
     TWD: "TWD",
     KRW: "KRW",
@@ -1734,27 +1646,28 @@ function renderBudget() {
   };
 
   if (budgetSelectedHeading) budgetSelectedHeading.textContent = selectedHeadingMap[selectedCurrency];
-  if (budgetOriginalHeading) budgetOriginalHeading.textContent = "KRW";
+  if (budgetOriginalHeading) budgetOriginalHeading.textContent = alternate;
 
   budgetHighlights.innerHTML = [
-    { label: t[state.lang].confirmedCostLabel, value: confirmedKrw, note: t[state.lang].confirmedCostNote },
-    { label: t[state.lang].flexibleBudgetLabel, value: flexibleKrw, note: t[state.lang].flexibleBudgetNote },
+
     { label: t[state.lang].totalTripCostLabel, value: totalTripKrw, note: t[state.lang].totalTripCostNote },
     { label: t[state.lang].perPersonCostLabel, value: perPersonKrw, note: t[state.lang].perPersonCostNote },
+    { label: t[state.lang].confirmedCostLabel, value: confirmedKrw, note: t[state.lang].confirmedCostNote },
+    { label: t[state.lang].flexibleBudgetLabel, value: flexibleKrw, note: t[state.lang].flexibleBudgetNote },
   ]
     .map(
       (item) => `
         <article class="bullet-card budget-highlight-item">
           <div class="bullet-title">${item.label}</div>
           <div class="budget-main">${formatCurrency(item.value, selectedCurrency)}</div>
-          <div class="budget-original">${formatCurrency(item.value, "KRW")} · ${item.note}</div>
+          <div class="budget-original">${formatCurrency(item.value, alternate)} · ${item.note}</div>
         </article>
       `
     )
     .join("");
 
   budgetSummary.innerHTML = data.budgetSummary
-    .map((item) => `<article class="budget-summary-card"><div class="budget-summary-label">${getText(item.label)}</div><div class="budget-summary-value">${formatCurrency(item.krw, selectedCurrency)}</div><div class="budget-original">${formatCurrency(item.krw, "KRW")}</div></article>`)
+    .map((item) => `<article class="budget-summary-card"><div class="budget-summary-label">${getText(item.label)}</div><div class="budget-summary-value">${formatCurrency(item.krw, selectedCurrency)}</div><div class="budget-original">${formatCurrency(item.krw, alternate)}</div></article>`)
     .join("");
   budgetCards.innerHTML = data.budgetRows
     .map(
@@ -1762,7 +1675,7 @@ function renderBudget() {
         <article class="budget-card">
           <div class="budget-summary-label">${getText(item.item)}</div>
           <div class="budget-main">${formatCurrency(item.krw, selectedCurrency)}</div>
-          <div class="budget-original">${formatCurrency(item.krw, "KRW")} · ${getText(item.note)}</div>
+          <div class="budget-original">${formatCurrency(item.krw, alternate)} · ${getText(item.note)}</div>
         </article>
       `
     )
@@ -1773,7 +1686,7 @@ function renderBudget() {
         <tr>
           <td data-label="${t[state.lang].budgetItemHeading}">${getText(item.item)}</td>
           <td data-label="${selectedHeadingMap[selectedCurrency]}">${formatCurrency(item.krw, selectedCurrency)}</td>
-          <td data-label="KRW">${formatCurrency(item.krw, "KRW")}</td>
+          <td data-label="${alternate}">${formatCurrency(item.krw, alternate)}</td>
           <td data-label="${t[state.lang].budgetNoteHeading}">${getText(item.note)}</td>
         </tr>
       `
@@ -1843,7 +1756,7 @@ function renderLinks() {
 function renderAll() {
   renderI18n();
   renderHero();
-  renderKeyInfo();
+
   renderOverview();
   renderFlights();
   renderHotel();
